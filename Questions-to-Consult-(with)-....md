@@ -6,7 +6,7 @@
 ## 4. _We have a staging Virtuoso instance running at [http://virtuoso.staging.simssa.ca/](http://virtuoso.staging.simssa.ca/). A McGill VPN is needed._ 
 > I can not log on above website<br>
 ## 5. About Future TODOs [TODOs](https://github.com/DDMAL/linkedmusic-datalake/wiki/Future-TODOs:)
-How to understand the 1.<br>
+How to understand the 1."nstead of having to flatten..."<br>
 Where to see "See more on what I did with SIMSSADB"<br>
 ***
 
