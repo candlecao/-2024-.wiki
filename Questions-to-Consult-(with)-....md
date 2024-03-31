@@ -9,5 +9,4 @@
 How to understand the 1."nstead of having to flatten..."<br>
 Where to see "See more on what I did with SIMSSADB"<br>
 ***
-
 How to usually operate on virtuoso as installed?
