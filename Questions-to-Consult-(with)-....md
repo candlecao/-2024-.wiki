@@ -11,4 +11,4 @@ Where to see "See more on what I did with SIMSSADB"<br>
 ***
 How to usually operate on virtuoso as installed?
 ## 2. Jacob
-### 2.1 Shall we start with(Could u please introduce) a case to showcase the use of github like 
+### 2.1 Shall we start with(Could u please introduce) a case to showcase the use of github like [virtuoso-opensource](https://github.com/openlink/virtuoso-opensource)
