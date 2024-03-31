@@ -2,3 +2,4 @@
 1. How to export data into the format of "turtle" from virtuoso?
 > Actually i tried successfully before, but failed now<br>
 2. Can u make examples of "Sponge"?(referring to context of Openlink Virtuoso for LinkedMusic, Hong Van Pham, Hanwen Zhang; [Openlink Vir for LinkedM](https://linkedmusic.ca/pdfs/Virtuoso%20-%20LinkedMusic%20Project.pdf))
+3. Could u please demonstrate--how to retrieve & convert data into JSON-LD format with respect to [linkedmusic-datalake](https://github.com/DDMAL/linkedmusic-datalake)
