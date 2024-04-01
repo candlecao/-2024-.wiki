@@ -14,3 +14,5 @@ How to usually operate on virtuoso as installed?
 ### 2.1 Shall we start with(Could u please introduce) a case to showcase the use of github like [virtuoso-opensource](https://github.com/openlink/virtuoso-opensource)
 ## 3. Kyrie
 ### 3.1 As to [https://wikidata.reconci.link/](https://wikidata.reconci.link/), how to use the following URL in OpenRefine: [https://wikidata.reconci.link/en/api](https://wikidata.reconci.link/en/api).
+### 3.2 How to import a json-ld into an OpenRefine?
+i encountered some problems when i tried to get from URI [https://raw.githubusercontent.com/DDMAL/linkedmusic-datalake/main/cantusdb/jsonld/compact.jsonld](https://raw.githubusercontent.com/DDMAL/linkedmusic-datalake/main/cantusdb/jsonld/compact.jsonld) to ..., it prompted ...problem encountered loading a remote context
