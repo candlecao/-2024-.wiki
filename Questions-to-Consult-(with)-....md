@@ -22,4 +22,4 @@ Create project/This Computer/Choose Files--the button doesn't respond as clicked
 ### 4.1 **To recite your/our assignment/task and a general summary of TODO**
 #### 4.1.1 Know the schema of each database
 #### 4.1.2 Reconcile(entity-mapping-ish): supply/make up our databases with the properties from Wiki
-#### 4.1.3 Transferring to RDF and store into Virtuoso
+#### 4.1.3 Transfer to RDF and store into Virtuoso
