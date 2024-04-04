@@ -27,5 +27,9 @@ Create project/This Computer/Choose Files--the button doesn't respond as clicked
 Do u know "federal query" or share with me
 #### 4.1.4 ...
 would u know _Open Linked Data Cloud_ which could skip ontology?
-### 4.2 Could u please assign a tecc-assistant for me specially?
-#### 4.2.1 Who in our lab is most professional in preliminary knowledge of database tech, whom i want to refer to for help?
+### 4.2 Questions
+1. Can i know the schemas of all the databases we have soon, especially via visualization?
+> Jacab: Django to be learned before i get to know
+### 4.3 Request
+#### 4.3.1 Could u please assign a tecc-assistant for me specially?
+Who in our lab is most professional in preliminary knowledge of database tech, whom i want to refer to for help?
