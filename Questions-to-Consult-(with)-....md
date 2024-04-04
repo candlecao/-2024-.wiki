@@ -18,6 +18,7 @@ How to usually operate on virtuoso as installed?
 i encountered some problems when i tried to get from URI [https://raw.githubusercontent.com/DDMAL/linkedmusic-datalake/main/cantusdb/jsonld/compact.jsonld](https://raw.githubusercontent.com/DDMAL/linkedmusic-datalake/main/cantusdb/jsonld/compact.jsonld) to ..., it prompted "...problem encountered loading a remote context"
 ### 3.3 Sth. that doesn't work
 Create project/This Computer/Choose Files--the button doesn't respond as clicked
+
 ## 4. Pro. Ich.
 ### 4.1 **To recite your/our assignment/task and a general summary of TODO**
 #### 4.1.1 Know the schema of each database
@@ -26,3 +27,4 @@ Create project/This Computer/Choose Files--the button doesn't respond as clicked
 Do u know "federal query" or share with me
 #### 4.1.4 ...
 would u know _Open Linked Data Cloud_ which could skip ontology?
+### 4.2 Could u please assign a tecc-assistant for me specially?
