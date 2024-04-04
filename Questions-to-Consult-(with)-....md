@@ -23,18 +23,20 @@ Create project/This Computer/Choose Files--the button doesn't respond as clicked
 ### 4.1 What i did in the past
 1. OpenRefine
 It's like entities mapping
-2. terminal study with git, and soon progress to git hub
+2. Terminal study with git, and soon progress to git hub
 3. Django, a little
-### 4.1 **To recite your/our assignment/task and a general summary of TODO**
-#### 4.1.1 Know the schema of each database
-#### 4.1.2 Reconcile(entity-mapping-ish): supply/make up our databases with the properties from Wiki
-#### 4.1.3 Transfer to RDF and store into Virtuoso
+4. Invited into a experiment group about ontologies-automatic-mapping 
+### 4.2 **To recite your/our assignment/task and a general summary of TODO**
+#### 4.2.1 Know the schema of each database
+#### 4.2.2 Reconcile(entity-mapping-ish): supply/make up our databases with the properties from Wiki
+#### 4.2.3 Transfer to RDF and store into Virtuoso
 Do u know "federal query" or share with me
-#### 4.1.4 ...
+#### 4.2.4 ...
 would u know _Open Linked Data Cloud_ which could skip ontology?
-### 4.2 Questions
+### 4.3 Questions
 1. Can i know the schemas of all the databases we have soon, especially via visualization?
 > Jacab: Django to be learned before i get to know
-### 4.3 Request
+2. A lot of obstacles on computing tech
+### 4.4 Request
 #### 4.3.1 Could u please assign a tecc-assistant for me specially?
 Who in our lab is most professional in preliminary knowledge of database tech, whom i want to refer to for help?
