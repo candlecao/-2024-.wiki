@@ -20,6 +20,10 @@ i encountered some problems when i tried to get from URI [https://raw.githubuser
 Create project/This Computer/Choose Files--the button doesn't respond as clicked
 
 ## 4. Pro. Ich.
+### 4.1 What i did in the past
+1. OpenRefine
+2. terminal study with git, and soon progress to git hub
+3. Django, a little
 ### 4.1 **To recite your/our assignment/task and a general summary of TODO**
 #### 4.1.1 Know the schema of each database
 #### 4.1.2 Reconcile(entity-mapping-ish): supply/make up our databases with the properties from Wiki
