@@ -28,3 +28,4 @@ Do u know "federal query" or share with me
 #### 4.1.4 ...
 would u know _Open Linked Data Cloud_ which could skip ontology?
 ### 4.2 Could u please assign a tecc-assistant for me specially?
+#### 4.2.1 Who in our lab is most professional in preliminary knowledge of database tech, whom i want to refer to for help?
