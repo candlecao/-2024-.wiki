@@ -22,6 +22,7 @@ Create project/This Computer/Choose Files--the button doesn't respond as clicked
 ## 4. Pro. Ich.
 ### 4.1 What i did in the past
 1. OpenRefine
+It's like entities mapping
 2. terminal study with git, and soon progress to git hub
 3. Django, a little
 ### 4.1 **To recite your/our assignment/task and a general summary of TODO**
