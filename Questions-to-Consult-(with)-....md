@@ -49,5 +49,8 @@ would u know _Open Linked Data Cloud_ which could skip ontology?
 2. A lot of obstacles on computing tech
 ### 4.4 Request
 Can somebody of us help me with the adjustment of resolution/displaying of a monitor which i newly bought?
+Social I N not ready?
+VR
+Hydro westmount
 ##### 4.4.1 Could u please assign a tecc-assistant for me specially?
 Who in our lab is most professional in preliminary knowledge of database tech, whom i want to refer to for help?
