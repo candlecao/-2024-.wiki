@@ -25,12 +25,14 @@ Create project/This Computer/Choose Files--the button doesn't respond as clicked
 It's like entities mapping, with some embedded algorithm so as to put the mapping semiautomatic
 2. Terminal study with git, and soon progress to git hub
 3. Django, a little and with an official tutorial about writing a simple Django app
-Afaik, regarding grasping a database, it consists of:
+Afaik, regarding developing an application of Web, the front/back ends, grasping a database, it envoles:
 > 3.1 Model--relates to layout of a database, specifically schema/structure<br> 
 > 3.2 Template(otherwise--view)--how is data displayed, like with HTML<br>
 > 3.3 View--what data is displayed?
 
-After all, i want to use Django to better master the schema of all the databases to be transferred to RDF
+Reviewing python.
+After all, i want to use Django to better master the schema of all the databases to be transferred to RDF, and in order to grow a seasoned digital product manager, especially..."2.""3."
+
 
 4. Invited into/having appointed a (my domestic) experiment group about ontologies-automatic-mapping 
 ### 4.2 **To recite your/our assignment/task and a general summary of TODO**
