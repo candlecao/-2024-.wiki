@@ -29,7 +29,7 @@ Afaik, regarding developing an application of Web, the front/back ends, grasping
 > 3.1 Model--relates to layout of a database, specifically schema/structure<br> 
 > 3.2 Template(otherwise--view)--how is data displayed, like with HTML<br>
 > 3.3 View--what data is displayed?
-4. domestic staff:……
+4. domestic stuff:……
 
 Reviewing python.
 After all, i want to use Django to better master the schema of all the databases to be transferred to RDF, and in order to grow a seasoned digital product manager, especially..."2.""3."
