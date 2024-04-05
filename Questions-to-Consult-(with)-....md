@@ -22,10 +22,17 @@ Create project/This Computer/Choose Files--the button doesn't respond as clicked
 ## 4. Pro. Ich.
 ### 4.1 What i did in the past
 1. OpenRefine
-It's like entities mapping
+It's like entities mapping, with some embedded algorithm so as to put the mapping semiautomatic
 2. Terminal study with git, and soon progress to git hub
-3. Django, a little
-4. Invited into a experiment group about ontologies-automatic-mapping 
+3. Django, a little and with an official tutorial about writing a simple Django app
+Afaik, regarding grasping a database, it consists of:
+> 3.1 Model--relates to layout of a database, specifically schema/structure 
+> 3.2 Template(otherwise--view)--how is data displayed, like with HTML
+> 3.3 View--what data is displayed?
+
+After all, i want to use Django to better master the schema of all the databases to be transferred to RDF
+
+4. Invited into/having appointed a (my domestic) experiment group about ontologies-automatic-mapping 
 ### 4.2 **To recite your/our assignment/task and a general summary of TODO**
 #### 4.2.1 Know the schema of each database
 #### 4.2.2 Reconcile(entity-mapping-ish): supply/make up our databases with the properties from Wiki
