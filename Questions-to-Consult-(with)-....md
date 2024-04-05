@@ -44,7 +44,7 @@ Do u know "federal query" or share with me
 would u know _Open Linked Data Cloud_ which could skip ontology?
 ### 4.3 Questions
 1. Can i know the schemas of all the databases we have soon, especially via visualization?
-> Junjun: Visualization of triples counts-with respect to no matter rdf or ontologies
+> Junjun: Visualization of triples counts-with respect to no matter rdf or ontologies<br>
 > Jacab: Django to be learned before i get to know
 2. A lot of obstacles on computing tech
 ### 4.4 Request
