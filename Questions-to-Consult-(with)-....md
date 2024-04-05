@@ -22,14 +22,14 @@ Create project/This Computer/Choose Files--the button doesn't respond as clicked
 ## 4. Pro. Ich.
 ### 4.1 What i did in the past
 1. OpenRefine
-It's like entities mapping, with some embedded algorithm so as to put the mapping semiautomatic
+It's like entities mapping, with some embedded algorithm so as to put the mapping semi-automatic
 2. Terminal study with git, and soon progress to git hub
 3. Django, a little and with an official tutorial about writing a simple Django app
 Afaik, regarding developing an application of Web, the front/back ends, grasping a database, it envoles:
 > 3.1 Model--relates to layout of a database, specifically schema/structure<br> 
 > 3.2 Template(otherwise--view)--how is data displayed, like with HTML<br>
 > 3.3 View--what data is displayed?
-4. domestic stuff:……
+4. domestic stuff:…… semantics projects in my home-country: the second plan, which i think could be an experiemnt for reference for us
 
 Reviewing python.
 After all, i want to use Django to better master the schema of all the databases to be transferred to RDF, and in order to grow a seasoned digital product manager, especially..."2.""3."
