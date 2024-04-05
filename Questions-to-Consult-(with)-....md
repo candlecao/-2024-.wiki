@@ -29,10 +29,10 @@ Afaik, regarding developing an application of Web, the front/back ends, grasping
 > 3.1 Model--relates to layout of a database, specifically schema/structure<br> 
 > 3.2 Template(otherwise--view)--how is data displayed, like with HTML<br>
 > 3.3 View--what data is displayed?
+4. domestic staff:……
 
 Reviewing python.
 After all, i want to use Django to better master the schema of all the databases to be transferred to RDF, and in order to grow a seasoned digital product manager, especially..."2.""3."
-
 
 4. Invited into/having appointed a (my domestic) experiment group about ontologies-automatic-mapping 
 ### 4.2 **To recite your/our assignment/task and a general summary of TODO**
@@ -44,6 +44,7 @@ Do u know "federal query" or share with me
 would u know _Open Linked Data Cloud_ which could skip ontology?
 ### 4.3 Questions
 1. Can i know the schemas of all the databases we have soon, especially via visualization?
+> Junjun: Visualization of triples counts-with respect to no matter rdf or ontologies
 > Jacab: Django to be learned before i get to know
 2. A lot of obstacles on computing tech
 ### 4.4 Request
