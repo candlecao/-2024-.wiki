@@ -24,6 +24,7 @@ Create project/This Computer/Choose Files--the button doesn't respond as clicked
 1. OpenRefine
 It's like entities mapping, with some embedded algorithm so as to put the mapping semi-automatic
 2. Terminal study with git, and soon progress to git hub
+> I used to have fragmented learning
 3. Django, a little and with an official tutorial about writing a simple Django app
 Afaik, regarding developing an application of Web, the front/back ends, grasping a database, it envoles:
 > 3.1 Model--relates to layout of a database, specifically schema/structure<br> 
