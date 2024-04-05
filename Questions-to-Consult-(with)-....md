@@ -26,8 +26,8 @@ It's like entities mapping, with some embedded algorithm so as to put the mappin
 2. Terminal study with git, and soon progress to git hub
 3. Django, a little and with an official tutorial about writing a simple Django app
 Afaik, regarding grasping a database, it consists of:
-> 3.1 Model--relates to layout of a database, specifically schema/structure 
-> 3.2 Template(otherwise--view)--how is data displayed, like with HTML
+> 3.1 Model--relates to layout of a database, specifically schema/structure<br> 
+> 3.2 Template(otherwise--view)--how is data displayed, like with HTML<br>
 > 3.3 View--what data is displayed?
 
 After all, i want to use Django to better master the schema of all the databases to be transferred to RDF
