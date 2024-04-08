@@ -61,6 +61,6 @@ would u know _Open Linked Data Cloud_ which could skip ontology?
 2. Social I N not ready?
 3. VR
 4. Hydro westmount
-5. ……
+5. I want to begin the reconciliation for cantusDB if that is essentially finalized; who could be responsible to give me the data?
 ##### 4.4.1 Could u please assign a tecc-assistant for me specially?
 Who in our lab is most professional in preliminary knowledge of database tech, whom i want to refer to for help?
