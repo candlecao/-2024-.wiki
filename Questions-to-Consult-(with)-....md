@@ -11,6 +11,7 @@ Where to see "See more on what I did with SIMSSADB"<br>
 ***
 How to usually operate on virtuoso as installed?
 ## 2. Jacob
+### 2.0 Can u export the data of cantusDB to me as early?
 ### 2.1 Shall we start with(Could u please introduce) a case to showcase the use of github like [virtuoso-opensource](https://github.com/openlink/virtuoso-opensource)
 ### 2.2 (Apr 6) Can i take over the engineering files of CantusDB?
 > So as to go through it with Django
