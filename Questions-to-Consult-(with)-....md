@@ -14,6 +14,9 @@ How to usually operate on virtuoso as installed?
 ### 2.1 Shall we start with(Could u please introduce) a case to showcase the use of github like [virtuoso-opensource](https://github.com/openlink/virtuoso-opensource)
 ### 2.2 (Apr 6) Can i take over the engineering files of CantusDB?
 > So as to go through it with Django
+### 2.3 Some Feedback
+>* I found the term, called mapping cardinality(or "cardinality ratio"), such as 1 to 1, 1 to many, many to 1, many to many
+>* As for what you introduced "topological" structure of the schema of cantusDB, may i say it like "The substantially granular entity in cantusDB is a chant."(I just try to practice professional English)
 ## 3. Kyrie
 ### 3.1 As to [https://wikidata.reconci.link/](https://wikidata.reconci.link/), how to use the following URL in OpenRefine: [https://wikidata.reconci.link/en/api](https://wikidata.reconci.link/en/api).
 ### 3.2 How to import a json-ld into an OpenRefine?
