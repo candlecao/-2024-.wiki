@@ -24,7 +24,8 @@ How to usually operate on virtuoso as installed?
 i encountered some problems when i tried to get from URI [https://raw.githubusercontent.com/DDMAL/linkedmusic-datalake/main/cantusdb/jsonld/compact.jsonld](https://raw.githubusercontent.com/DDMAL/linkedmusic-datalake/main/cantusdb/jsonld/compact.jsonld) to ..., it prompted "...problem encountered loading a remote context"
 ### 3.3 Sth. that doesn't work
 Create project/This Computer/Choose Files--the button doesn't respond as clicked
-
+### 3.4 Reconcile/Facets/Best candidate's types
+--explain specifically?
 ## 4. Pro. Ich.
 ### 4.1 What i did in the past
 1. OpenRefine
