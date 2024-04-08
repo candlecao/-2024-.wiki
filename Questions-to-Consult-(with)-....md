@@ -50,14 +50,16 @@ Do u know "federal query" or share with me
 #### 4.2.4 ...
 would u know _Open Linked Data Cloud_ which could skip ontology?
 ### 4.3 Questions
-1. Can i know the schemas of all the databases we have soon, especially via visualization?
+#### 4.3.1 Can i know the schemas of all the databases we have soon, especially via visualization?
 > Junjun: Visualization of triples counts-with respect to no matter rdf or ontologies<br>
 > Jacab: Django to be learned before i get to know
-2. A lot of obstacles on computing tech
+#### 4.3.2 A lot of obstacles on computing tech
+##### 4.3.2.1 who is most proficient in Open Refine?
 ### 4.4 Request
 1. Can somebody of us help me with the adjustment of resolution/displaying of a monitor which i newly bought?
 2. Social I N not ready?
 3. VR
 4. Hydro westmount
+5. ……
 ##### 4.4.1 Could u please assign a tecc-assistant for me specially?
 Who in our lab is most professional in preliminary knowledge of database tech, whom i want to refer to for help?
