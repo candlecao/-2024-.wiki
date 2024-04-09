@@ -4,6 +4,8 @@
 ### 1.2 Can u make examples of "Sponge"?(referring to context of Openlink Virtuoso for LinkedMusic, Hong Van Pham, Hanwen Zhang; [Openlink Vir for LinkedM](https://linkedmusic.ca/pdfs/Virtuoso%20-%20LinkedMusic%20Project.pdf))
 ### 1.3 Could u please demonstrate--how to retrieve & convert data into JSON-LD format with respect to [linkedmusic-datalake](https://github.com/DDMAL/linkedmusic-datalake)
 ### 1.4 _We have a staging Virtuoso instance running at [http://virtuoso.staging.simssa.ca/](http://virtuoso.staging.simssa.ca/). A McGill VPN is needed._ 
+### 1.5 (Hi, guys. )Is there some tools & programing that help convert Json(-ld) to RDF
+> Maybe rdfLB?
 > I can not log on above website<br>
 ### 1.5 About Future TODOs [TODOs](https://github.com/DDMAL/linkedmusic-datalake/wiki/Future-TODOs:)
 How to understand the 1."nstead of having to flatten..."<br>
