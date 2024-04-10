@@ -58,6 +58,7 @@ would u know _Open Linked Data Cloud_ which could skip ontology?
 > Jacab: Django to be learned before i get to know
 #### 4.3.2 A lot of obstacles on computing tech
 ##### 4.3.2.1 who is most proficient in Open Refine?
+#### 4.3.3 Is that enough for me to only care about the new CantusDB?
 ### 4.4 Request
 1. Can somebody of us help me with the adjustment of resolution/displaying of a monitor which i newly bought?
 2. Social I N not ready?
