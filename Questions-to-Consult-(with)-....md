@@ -53,9 +53,12 @@ would u know _Open Linked Data Cloud_ which could skip ontology?
 ### 4.3 Questions
 #### 4.3.0 Data Reconciliation
 ……To make sure of detailed task: 
-* Find the "wiki ID"(@id, just IRI/URI) for classes, properties corresponding to each "entity"(including class, property, that is thing that have an IRI) of our database(s)
+* Find the "wiki ID"(@id, just IRI/URI) for classes, properties to correspond to each "entity"(including class, property, that is thing that have an IRI) of our database(s)
+> Eg.: If there r no specific class from wiki data to correspond to a class of ours, then we can substitute with the parent class of the aimed class; so it is with the property's case
 * Find a "wiki ID" which begins with "Q"(?) corresponding to each instance(item) of ours;
-> Eg.: If there r no specific class's wiki ID for a class of us, then we can substitute with the parent class of the aimed class; so it is with the property's case
+> Like Bach, Mozart, Beethoven, who r so prominent that could absolute be found with a Q-prefixed name in wiki data
+* If an instance(item) can not be found in wiki data, we just try to make sure of the class it belongs to
+* In the future, we can do contribution to wiki data, which is taking over that, hereby arousing a question:
 ##### 4.3.0.1
 about "incipit": "wdt:P1922",--I want to ask again, thank u!
 #### 4.3.1 Can i know the schemas of all the databases we have soon, especially via visualization?
