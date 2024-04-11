@@ -58,6 +58,8 @@ would u know _Open Linked Data Cloud_ which could skip ontology?
 ##### 4.3.2.1 who is most proficient in Open Refine?
 #### 4.3.3 Is that enough for me to only care about the new CantusDB?
 > some comparison between the old and the new; mentioning the API to export json data: https://github.com/DDMAL/CantusDB
+#### 4.3.4 As to Current Pipeline(p.10) of "[Openlink Virtuoso for LinkedMusic](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://linkedmusic.ca/pdfs/Virtuoso%20-%20LinkedMusic%20Project.pdf)", the Flattening is:
+using csv files corresponding to different entities(2-dimensional tables) in a RDB?
 ### 4.4 Request
 1. Can somebody of us help me with the adjustment of resolution/displaying of a monitor which i newly bought?
 2. Social I N not ready?
