@@ -83,3 +83,4 @@ using csv files corresponding to different entities(2-dimensional tables) in a R
 > In cantusdb.jsonld, there is a snippet '"database": "cantusdb:",'--what does the last ":" mean?
 ##### 4.4.1 Did u intentionally assign Jacob to tech-assist me?
 Who in our lab is most professional in preliminary knowledge of database tech, whom i want to refer to for help?
+7. Docker: need help
