@@ -67,5 +67,6 @@ would u know _Open Linked Data Cloud_ which could skip ontology?
 4. Hydro westmount
 5. I want to begin the reconciliation for cantusDB if that is essentially finalized; who could be responsible to give me the data?
 6. Von(? not sure of her name)--can i find her personally?
+> In cantusdb.jsonld, there is a snippet '"database": "cantusdb:",'--what does the last ":" mean?
 ##### 4.4.1 Could u please assign a tecc-assistant for me specially?
 Who in our lab is most professional in preliminary knowledge of database tech, whom i want to refer to for help?
