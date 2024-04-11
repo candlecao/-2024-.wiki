@@ -52,11 +52,12 @@ Do u know "federal query" or share with me
 would u know _Open Linked Data Cloud_ which could skip ontology?
 ### 4.3 Questions
 #### 4.3.0 Data Reconciliation
-……To make sure of details: 
-* Find a "wiki ID"(@id, just IRI/URI) which begins with "Q"(?) corresponding to each instance(item) of ours;
-* Find the wiki ID for classes, properties corresponding to each entity of our database(s)
+……To make sure of detailed task: 
+* Find the "wiki ID"(@id, just IRI/URI) for classes, properties corresponding to each "entity"(including class, property, that is thing that have an IRI) of our database(s)
+* Find a "wiki ID" which begins with "Q"(?) corresponding to each instance(item) of ours;
 > Eg.: If there r no specific class's wiki ID for a class of us, then we can substitute with the parent class of the aimed class; so it is with the property's case
- 
+##### 4.3.0.1
+about "incipit": "wdt:P1922",--I want to ask again, thank u!
 #### 4.3.1 Can i know the schemas of all the databases we have soon, especially via visualization?
 > Junjun: Visualization of triples counts-with respect to no matter rdf or ontologies<br>
 > Jacab: Django to be learned before i get to know--is that worthy of much time primarily?
