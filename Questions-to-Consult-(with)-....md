@@ -55,8 +55,9 @@ using csv files corresponding to different entities(2-dimensional tables) in a R
 ##### 4.4.1 Did u intentionally assign Jacob to tech-assist me?
 Who in our lab is most professional in preliminary knowledge of database tech, whom i want to refer to for help?
 
+***
 
-Don't have to read below:
+# Hi Professor Ich, please don't have to read below:
 ## 1. Hanwen Zhang 张瀚文
 ### 1.1 How to export data into the format of "turtle" from virtuoso?
 > Actually i tried successfully before, but failed now<br>
