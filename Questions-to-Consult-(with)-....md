@@ -53,8 +53,8 @@ would u know _Open Linked Data Cloud_ which could skip ontology?
 ### 4.3 Questions
 #### 4.3.0 Data Reconciliation
 ……To make sure of details: 
-* Find an "wiki ID"(@id, just IRI/URI) which begins with Q for each instance(item);
-* Find the wiki ID for classes, properties in our database(s)
+* Find a "wiki ID"(@id, just IRI/URI) which begins with "Q"(?) corresponding to each instance(item) of ours;
+* Find the wiki ID for classes, properties corresponding to each entity of our database(s)
 > Eg.: If there r no specific class's wiki ID for a class of us, then we can substitute with the parent class of the aimed class; so it is with the property's case
  
 #### 4.3.1 Can i know the schemas of all the databases we have soon, especially via visualization?
