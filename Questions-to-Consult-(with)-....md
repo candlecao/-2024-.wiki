@@ -1,33 +1,3 @@
-## 1. Hanwen Zhang 张瀚文
-### 1.1 How to export data into the format of "turtle" from virtuoso?
-> Actually i tried successfully before, but failed now<br>
-### 1.2 Can u make examples of "Sponge"?(referring to context of Openlink Virtuoso for LinkedMusic, Hong Van Pham, Hanwen Zhang; [Openlink Vir for LinkedM](https://linkedmusic.ca/pdfs/Virtuoso%20-%20LinkedMusic%20Project.pdf))
-### 1.3 Could u please demonstrate--how to retrieve & convert data into JSON-LD format with respect to [linkedmusic-datalake](https://github.com/DDMAL/linkedmusic-datalake)
-### 1.4 _We have a staging Virtuoso instance running at [http://virtuoso.staging.simssa.ca/](http://virtuoso.staging.simssa.ca/). A McGill VPN is needed._ 
-### 1.5 (Hi, guys. )Is there some tools & programing that help convert Json(-ld) to RDF
-> Maybe rdfLB?<br>
-> I can not log on above website<br>
-### 1.5 About Future TODOs [TODOs](https://github.com/DDMAL/linkedmusic-datalake/wiki/Future-TODOs:)
-How to understand the 1."nstead of having to flatten..."<br>
-Where to see "See more on what I did with SIMSSADB"<br>
-***
-How to usually operate on virtuoso as installed?
-## 2. Jacob
-### 2.0 Can u export the data of cantusDB to me as early?
-### 2.1 Shall we start with(Could u please introduce) a case to showcase the use of github like [virtuoso-opensource](https://github.com/openlink/virtuoso-opensource)
-### 2.2 (Apr 6) Can i take over the project files(engineering files) of CantusDB?
-> So as to go through it with Django
-### 2.3 Is https://arbutus.cloud.computecanada.ca/auth/login/?next=/project/containers/container/cantusdb/database%2520dumps for dumping cantus database?
-### 2.4 PostgreSQL
-Can it have the visualization of Schemas
-## 3. Kyrie
-### 3.1 As to [https://wikidata.reconci.link/](https://wikidata.reconci.link/), how to use the following URL in OpenRefine: [https://wikidata.reconci.link/en/api](https://wikidata.reconci.link/en/api).
-### 3.2 How to import a json-ld into an OpenRefine?
-i encountered some problems when i tried to get from URI [https://raw.githubusercontent.com/DDMAL/linkedmusic-datalake/main/cantusdb/jsonld/compact.jsonld](https://raw.githubusercontent.com/DDMAL/linkedmusic-datalake/main/cantusdb/jsonld/compact.jsonld) to ..., it prompted "...problem encountered loading a remote context"
-### 3.3 Sth. that doesn't work
-Create project/This Computer/Choose Files--the button doesn't respond as clicked
-### 3.4 Reconcile/Facets/Best candidate's types
---explain specifically?
 ## 4. Pro. Ich.
 ### 4.1 What i did in the past
 1. OpenRefine
@@ -85,3 +55,35 @@ using csv files corresponding to different entities(2-dimensional tables) in a R
 ##### 4.4.1 Did u intentionally assign Jacob to tech-assist me?
 Who in our lab is most professional in preliminary knowledge of database tech, whom i want to refer to for help?
 
+
+Don't have to read below:
+## 1. Hanwen Zhang 张瀚文
+### 1.1 How to export data into the format of "turtle" from virtuoso?
+> Actually i tried successfully before, but failed now<br>
+### 1.2 Can u make examples of "Sponge"?(referring to context of Openlink Virtuoso for LinkedMusic, Hong Van Pham, Hanwen Zhang; [Openlink Vir for LinkedM](https://linkedmusic.ca/pdfs/Virtuoso%20-%20LinkedMusic%20Project.pdf))
+### 1.3 Could u please demonstrate--how to retrieve & convert data into JSON-LD format with respect to [linkedmusic-datalake](https://github.com/DDMAL/linkedmusic-datalake)
+### 1.4 _We have a staging Virtuoso instance running at [http://virtuoso.staging.simssa.ca/](http://virtuoso.staging.simssa.ca/). A McGill VPN is needed._ 
+### 1.5 (Hi, guys. )Is there some tools & programing that help convert Json(-ld) to RDF
+> Maybe rdfLB?<br>
+> I can not log on above website<br>
+### 1.5 About Future TODOs [TODOs](https://github.com/DDMAL/linkedmusic-datalake/wiki/Future-TODOs:)
+How to understand the 1."nstead of having to flatten..."<br>
+Where to see "See more on what I did with SIMSSADB"<br>
+***
+How to usually operate on virtuoso as installed?
+## 2. Jacob
+### 2.0 Can u export the data of cantusDB to me as early?
+### 2.1 Shall we start with(Could u please introduce) a case to showcase the use of github like [virtuoso-opensource](https://github.com/openlink/virtuoso-opensource)
+### 2.2 (Apr 6) Can i take over the project files(engineering files) of CantusDB?
+> So as to go through it with Django
+### 2.3 Is https://arbutus.cloud.computecanada.ca/auth/login/?next=/project/containers/container/cantusdb/database%2520dumps for dumping cantus database?
+### 2.4 PostgreSQL
+Can it have the visualization of Schemas
+## 3. Kyrie
+### 3.1 As to [https://wikidata.reconci.link/](https://wikidata.reconci.link/), how to use the following URL in OpenRefine: [https://wikidata.reconci.link/en/api](https://wikidata.reconci.link/en/api).
+### 3.2 How to import a json-ld into an OpenRefine?
+i encountered some problems when i tried to get from URI [https://raw.githubusercontent.com/DDMAL/linkedmusic-datalake/main/cantusdb/jsonld/compact.jsonld](https://raw.githubusercontent.com/DDMAL/linkedmusic-datalake/main/cantusdb/jsonld/compact.jsonld) to ..., it prompted "...problem encountered loading a remote context"
+### 3.3 Sth. that doesn't work
+Create project/This Computer/Choose Files--the button doesn't respond as clicked
+### 3.4 Reconcile/Facets/Best candidate's types
+--explain specifically?
