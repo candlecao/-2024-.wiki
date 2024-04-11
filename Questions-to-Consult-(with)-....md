@@ -32,19 +32,20 @@ Create project/This Computer/Choose Files--the button doesn't respond as clicked
 ### 4.1 What i did in the past
 1. OpenRefine
 It's like entities mapping, with some embedded algorithm so as to put the mapping semi-automatic
-2. Terminal study with git, and soon progress to git hub
+2. Terminal study with git, progressing to git hub
 > I used to have fragmented learning
 3. Django, a little and with an official tutorial about writing a simple Django app
 Afaik, regarding developing an application of Web, the front/back ends, grasping a database, it envoles:
 > 3.1 Model--relates to layout of a database, specifically schema/structure<br> 
 > 3.2 Template(otherwise--view)--how is data displayed, like with HTML<br>
 > 3.3 View--what data is displayed?
-4. domestic stuff:…… semantics projects in my home-country: the second plan, which i think could be an experiemnt for reference for us
+4. Further under standing/playing with CantusDB
+5. domestic stuff:…… semantics projects in my home-country: the second plan, which i think could be an experiemnt for reference for us
 
 Reviewing python.
 After all, i want to use Django to better master the schema of all the databases to be transferred to RDF, and in order to grow a seasoned digital product manager, especially..."2.""3."
 
-4. Invited into/having appointed a (my domestic) experiment group about ontologies-automatic-mapping 
+6. Invited into/having appointed a (my domestic) experiment group about ontologies-automatic-mapping 
 ### 4.2 **To recite your/our assignment/task and a general summary of TODO**
 #### 4.2.1 Know the schema of each database
 #### 4.2.2 Reconcile(entity-mapping-ish): supply/make up our databases with the properties from Wiki
@@ -80,5 +81,5 @@ using csv files corresponding to different entities(2-dimensional tables) in a R
 5. I want to begin the reconciliation for cantusDB if that is essentially finalized; who could be responsible to give me the data?
 6. Von(? not sure of her name)--can i find her personally?
 > In cantusdb.jsonld, there is a snippet '"database": "cantusdb:",'--what does the last ":" mean?
-##### 4.4.1 Could u please assign a tecc-assistant for me specially?
+##### 4.4.1 Did u intentionally assign Jacob to tech-assist me?
 Who in our lab is most professional in preliminary knowledge of database tech, whom i want to refer to for help?
