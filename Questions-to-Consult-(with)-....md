@@ -57,7 +57,7 @@ would u know _Open Linked Data Cloud_ which could skip ontology?
 > Eg.: If there r no specific class from wiki data to correspond to a class of ours, then we can substitute with the parent class of the aimed class; so it is with the property's case
 >> IF there is no class/property at all!, we have to define--that is the work about ontology
 * Find a "wiki ID" which begins with "Q"(?) corresponding to each instance(item) of ours;
-> Like Bach, Mozart, Beethoven, who r so prominent that could absolute be found with a Q-prefixed name in wiki data
+> Like Bach, Mozart, Beethoven, who r so prominent that could absolute be found with a Q-prefixed ID in wiki data
 * If an instance(item) can not be found in wiki data, we just try to make sure of the class it belongs to
 * In the future, we can do contribution to wiki data, which is taking over that, hereby arousing a question:
 ##### 4.3.0.1
