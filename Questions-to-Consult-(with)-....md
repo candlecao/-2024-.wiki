@@ -51,6 +51,12 @@ Do u know "federal query" or share with me
 #### 4.2.4 ...
 would u know _Open Linked Data Cloud_ which could skip ontology?
 ### 4.3 Questions
+#### 4.3.0 Data Reconciliation
+……To make sure of details: 
+* Find an "wiki ID"(@id, just IRI/URI) which begins with Q for each instance(item);
+* Find the wiki ID for classes, properties in our database(s)
+> Eg.: If there r no specific class's wiki ID for a class of us, then we can substitute with the parent class of the aimed class; so it is with the property's case
+ 
 #### 4.3.1 Can i know the schemas of all the databases we have soon, especially via visualization?
 > Junjun: Visualization of triples counts-with respect to no matter rdf or ontologies<br>
 > Jacab: Django to be learned before i get to know--is that worthy of much time primarily?
@@ -64,7 +70,6 @@ using csv files corresponding to different entities(2-dimensional tables) in a R
 ### 4.4 Request
 2. Social I N not ready?--Ready(April 11)
 3. VR
-4. Hydro westmount
 5. I want to begin the reconciliation for cantusDB if that is essentially finalized; who could be responsible to give me the data?
 6. Von(? not sure of her name)--can i find her personally?
 > In cantusdb.jsonld, there is a snippet '"database": "cantusdb:",'--what does the last ":" mean?
