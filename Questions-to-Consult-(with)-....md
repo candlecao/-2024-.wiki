@@ -62,8 +62,7 @@ would u know _Open Linked Data Cloud_ which could skip ontology?
 using csv files corresponding to different entities(2-dimensional tables) in a RDB?
 #### ……
 ### 4.4 Request
-1. Can somebody of us help me with the adjustment of resolution/displaying of a monitor which i newly bought?
-2. Social I N not ready?
+2. Social I N not ready?--Ready(April 11)
 3. VR
 4. Hydro westmount
 5. I want to begin the reconciliation for cantusDB if that is essentially finalized; who could be responsible to give me the data?
