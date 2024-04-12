@@ -3,15 +3,20 @@
 #### 4.1.1. OpenRefine
 Learned some further skills of OpenRefine like facet/filter, and basically find the way to get the URI from wikidata to my local items, and how to more accurately realize data reconciliation.
 #### 4.1.2. Further "onboarding study"
-4.1.2.2 Mac: Terminal study with git, git hub
+##### 4.1.2.2 Mac: Terminal study with git, git hub
 I finish a whole process of git hub training, like how to synchronize the fork files with the DDMAL version, the local files with the fork and some "shortcut keys" or commands like push request request, pull request. . It' complicated but rigorous. To conclude, I think it would better help me get engaged with the technical cooperation in our lab.
-4.1.2.3 Django, get further familiarized to that. My purpose: just to read not to grasp the skills of that.
-#### 4.1.3  Further under standing/playing with CantusDB
-I make a comparison of 
+##### 4.1.2.3 Django, get further familiarized to that. My purpose: just to read not to grasp the skills of that.
+#### 4.1.3  Further understanding/playing with CantusDB
+Regarding to get fully familiar with the schema of CantusDB, I make a parallel comparison among Django models, the model instructions of our git hub web pages and the webpages of CantusDB. 
+### 4.2 Questions: how to get the data in format of csv and so on? Do we have an api where we can download datas freely so as to study the data reconciliation freely?
+Dockers
+### 4.3 Next week's plan
+I will shift to Virtuoso Stuff, because I have known that Open refine and Json-ld might just be temporary/transitional method/formats. Sponge in Virtuoso may better facilitate the work flow.
 
-5. domestic stuff:…… semantics projects in my home-country: the second plan, which i think could be an experiemnt for reference for us
 
-Reviewing python.
+***
+
+
 After all, i want to use Django to better master the schema of all the databases to be transferred to RDF, and in order to grow a seasoned digital product manager, especially..."2.""3."
 
 6. Invited into/having appointed a (my domestic) experiment group about ontologies-automatic-mapping 
