@@ -1,4 +1,5 @@
 ## 4. Pro. Ich.
+spent most of the time at home, a decoration was ongoing
 ### 4.1 What I did in the past
 #### 4.1.1. OpenRefine
 Learned some further skills of OpenRefine like facet/filter, and basically find the way to get the URI from wikidata to my local items, and how to more accurately realize data reconciliation.
@@ -9,7 +10,7 @@ I finish a whole process of git hub training, like how to synchronize the fork f
 #### 4.1.3  Further understanding/playing with CantusDB
 Regarding to get fully familiar with the schema of CantusDB, I make a parallel comparison among Django models, the model instructions of our git hub web pages and the webpages of CantusDB. 
 ### 4.2 Questions: how to get the data in format of csv and so on? Do we have an api where we can download datas freely so as to study the data reconciliation freely?
-Dockers
+Dockers.
 ### 4.3 Next week's plan
 I will shift to Virtuoso Stuff, because I have known that Open refine and Json-ld might just be temporary/transitional method/formats. Sponge in Virtuoso may better facilitate the work flow.
 
