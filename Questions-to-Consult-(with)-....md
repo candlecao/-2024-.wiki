@@ -1,16 +1,14 @@
 ## 4. Pro. Ich.
 ### 4.1 What I did in the past
-1. OpenRefine
+#### 4.1.1. OpenRefine
 Learned some further skills of OpenRefine like facet/filter, and basically find the way to get the URI from wikidata to my local items, and how to more accurately realize data reconciliation.
-2. Terminal study with git, git hub
-I finish a whole process of from
+#### 4.1.2. Further "onboarding study"
+4.1.2.2 Mac: Terminal study with git, git hub
+I finish a whole process of git hub training, like how to synchronize the fork files with the DDMAL version, the local files with the fork and some "shortcut keys" or commands like push request request, pull request. . It' complicated but rigorous. To conclude, I think it would better help me get engaged with the technical cooperation in our lab.
+4.1.2.3 Django, get further familiarized to that. My purpose: just to read not to grasp the skills of that.
+#### 4.1.3  Further under standing/playing with CantusDB
+I make a comparison of 
 
-3. Django, a little and with an official tutorial about writing a simple Django app
-Afaik, regarding developing an application of Web, the front/back ends, grasping a database, it envoles:
-> 3.1 Model--relates to layout of a database, specifically schema/structure<br> 
-> 3.2 Template(otherwise--view)--how is data displayed, like with HTML<br>
-> 3.3 View--what data is displayed?
-4. Further under standing/playing with CantusDB
 5. domestic stuff:…… semantics projects in my home-country: the second plan, which i think could be an experiemnt for reference for us
 
 Reviewing python.
