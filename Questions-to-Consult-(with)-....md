@@ -1,9 +1,10 @@
 ## 4. Pro. Ich.
-### 4.1 What i did in the past
+### 4.1 What I did in the past
 1. OpenRefine
-It's like entities mapping, with some embedded algorithm so as to put the mapping semi-automatic
-2. Terminal study with git, progressing to git hub
-> I used to have fragmented learning
+Learned some further skills of OpenRefine like facet/filter, and basically find the way to get the URI from wikidata to my local items, and how to more accurately realize data reconciliation.
+2. Terminal study with git, git hub
+I finish a whole process of from
+
 3. Django, a little and with an official tutorial about writing a simple Django app
 Afaik, regarding developing an application of Web, the front/back ends, grasping a database, it envoles:
 > 3.1 Model--relates to layout of a database, specifically schema/structure<br> 
