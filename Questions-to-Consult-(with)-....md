@@ -72,9 +72,10 @@ Who in our lab is most professional in preliminary knowledge of database tech, w
 ### 1.5 (Hi, guys. )Is there some tools & programing that help convert Json(-ld) to RDF
 > Maybe rdfLB?<br>
 > I can not log on above website<br>
-### 1.5 About Future TODOs [TODOs](https://github.com/DDMAL/linkedmusic-datalake/wiki/Future-TODOs:)
+### 1.6 About Future TODOs [TODOs](https://github.com/DDMAL/linkedmusic-datalake/wiki/Future-TODOs:)
 How to understand the 1."nstead of having to flatten..."<br>
 Where to see "See more on what I did with SIMSSADB"<br>
+### 1.7 Von是如何实现属性的映射的？
 ***
 How to usually operate on virtuoso as installed?
 ## 2. Jacob
