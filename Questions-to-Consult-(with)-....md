@@ -49,7 +49,7 @@ about "incipit": "wdt:P1922",--I want to ask again, thank u!
 > some comparison between the old and the new; mentioning the API to export json data: https://github.com/DDMAL/CantusDB
 #### 4.3.4 As to Current Pipeline(p.10) of "[Openlink Virtuoso for LinkedMusic](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://linkedmusic.ca/pdfs/Virtuoso%20-%20LinkedMusic%20Project.pdf)", the Flattening is:
 using csv files corresponding to different entities(2-dimensional tables) in a RDB?
-#### 4.3.5 Where is Wikidata API? Is that [Wikidata:REST API](https://www.wikidata.org/wiki/Wikidata:REST_API)
+#### 4.3.5 Where is Wikidata API? Is that [Wikidata:REST API](https://www.wikidata.org/wiki/Wikidata:REST_API)?
 ### 4.4 Request
 2. Social I N not ready?--Ready(April 11)
 3. VR
