@@ -1,13 +1,13 @@
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
-2. to program codes to output json-ld is taking a roundabout course cuz virtuoso can do that<br>
-3. how to get other class of Cantus?(for json-ld reason)<br>
+2. how to get other class of Cantus?(for json-ld reason)<br>
 > if i have a lot of classes(entities)(1.chants 2.sources) to reconcile in a DB, it would be hard?! If it is only one spreadsheet, that would be easy
 > should I need to know the python coding about transfering a csv to json-ld?
-4. how to install a package called at the beginning<br>
-5. R2RML
-6. staging virtuoso
-5. who is most proficient in SQL’d database, and the query lan？
+>> to program codes to output json-ld is taking a roundabout course cuz virtuoso can do that<br>
+3. how to install a package called at the beginning<br>
+4. R2RML; about Von
+5. staging virtuoso
+6. who is most proficient in SQL’d database, and the query lan？
 col.
 
 ## 4. Pro. Ich.
