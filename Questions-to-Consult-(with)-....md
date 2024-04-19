@@ -15,6 +15,7 @@ Solution:(with Anna): make a relation with mode and tonality, that is about the 
 Questions: How can I reconcile with the property other than the property values?
 WikiData is a mess!? The property has even no domain and range.
 #### 4.1.2 I as an external editor reviewed an article commissioned by a magazine called _Digital Humanities_ in my home country.
+#### 4.1.2 Two interviews
 #### 4.1.2. Further "onboarding study"
 ##### 4.1.2.2 review the terminal operation
 ##### 4.1.2.3 Django, get further familiarized to that. My purpose: just to read not to grasp the skills of that.
