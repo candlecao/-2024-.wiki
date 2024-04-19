@@ -1,4 +1,5 @@
-to program to output json-ld is taking a roundabout course cuz virtuoso can do that..<br>
+to program to output json-ld is taking a roundabout course cuz virtuoso can do that<br>
+how to get other class of Cantus?(for json-ld reason)<br>
 how to install a package called at the beginning?<br>
 Questions: How can I reconcile with the property other than the property values?<br>
 who is most proficient in SQL
