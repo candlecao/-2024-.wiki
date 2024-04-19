@@ -8,10 +8,10 @@ I can upload, dump, query.<br>
 Map:**Relational database To Graph Data(Linked Data)**, and basically convert the schema to ontology correctly.<br>
 As to the converting tech, I may have to know another language: R2RML(RDB to RDF Mapping Language)<br>
 Amazing: a real time mapping between relational database and RDF database: you add data to relational database, it automatically synchronized, you can query with SPARQL<br>
-A retrospection/Strategy:...
+A Retrospection of/Strategy:...
 
 #### 4.1.2 OpenRefine
-I did a little further practice with "chant" items, and checked the original, found (out) quite a lot of mistakes in fields like Genre and Mode:<br>
+I did a little further practice with "chant" items of CantusDB, and checked the reconciled version on git hub; found (out) quite some mistakes in fields like Genre and Mode:<br>
 Wiki data is more of a "word-entry dictionary" rather than a "concept" dictionary<br>
 Solution:(with Anna): make a relation with mode and tonality, that is about dc:relation, (the work or Simple Knowledge Organization System)
 Questions: How can I reconcile with the property other than the property values?
