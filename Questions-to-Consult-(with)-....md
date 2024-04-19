@@ -1,6 +1,7 @@
 to program to output json-ld is taking a roundabout course cuz virtuoso can do that..<br>
 how to install a package called at the beginning?<br>
 Questions: How can I reconcile with the property other than the property values?<br>
+who is most proficient in SQL
 ## 4. Pro. Ich.
 ### 4.1 What I did in the past
 #### 4.1.1 Virtuoso
@@ -16,17 +17,20 @@ I did a little further practice with "chant" items of CantusDB, and checked the 
 Mode->Solution:(with Anna): make a relation with mode and tonality, that is about dc:relation, (the work or Simple Knowledge Organization System)<br>
 > Wiki data is more of a "word-entry dictionary" rather than a "concept" dictionary, which might make it less professional in terms of musicology<br>
 >> WikiData is a mess!? Some of the properties have even no domain and range.<br>
+Anyway, I find it a little embarrassing to go on with reconciliation task--thinking over it
 
 #### 4.1.2 In my leisured time: I, was an external editor, reviewed an article commissioned by a magazine called _Digital Humanities_ in my home country. The article is about some Chinese music's linked data.
 #### 4.1.3 Two interviews
 1. One of my domestic tutors about some advice about linked data<br>
-2. An engineer: consulted with him about the use the vision recgocnizaiton of chatGPT 4.0. I used it a little.
+2. An engineer: consulted with him about the use the vision recgocnizaiton of chatGPT 4.0. I used it a little. When you r learning... interface screenshot<br>
 
 ***
 
-### Daily Lifes and Questions:
-I was 
-
+### Daily Life and Questions:
+I was ...<br>
+occupied by many other things: health insurance...<br> 
+I got another email about<br>
+I hadn't realized... until a few days ago.2 emails: how can I have a zoom meeting or some other privilege/discount with the emails?
 #### 4.1.2. Further "onboarding study"
 ##### 4.1.2.2 review the terminal operation
 ##### 4.1.2.3 Django, get further familiarized to that. My purpose: just to read not to grasp the skills of that.
