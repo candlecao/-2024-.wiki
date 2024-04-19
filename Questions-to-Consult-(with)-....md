@@ -4,10 +4,12 @@ how to install a package called at the beginning?
 ### 4.1 What I did in the past
 #### 4.1.1 Virtuoso
 I spent most time on virtuoso:
-I can upload, dump. Relational database To Linked Data, and almost convert the schema to ontology correctly.
-As to the converting, I may know another language: R2RML
-amazing: a real time mapping between relational database and RDF database: you add data to relational database, and you can query with SPARQL
-A strategy:...
+I can upload, dump, query.<br> 
+Map:**Relational database To Graph Data(Linked Data)**, and basically convert the schema to ontology correctly.<br>
+As to the converting tech, I may have to know another language: R2RML(RDB to RDF Mapping Language)<br>
+Amazing: a real time mapping between relational database and RDF database: you add data to relational database, it automatically synchronized, you can query with SPARQL<br>
+A retrospection/Strategy:...
+
 #### 4.1.2 OpenRefine
 I did a little further practice with "chant" items, and checked the original, found (out) quite a lot of mistakes in fields like Genre and Mode:<br>
 Wiki data is more of a "word-entry dictionary" rather than a "concept" dictionary<br>
