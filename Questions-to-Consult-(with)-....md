@@ -1,3 +1,5 @@
+to program to output json-ld is taking a roundabout course cuz virtuoso can do that..
+how to install a package?
 ## 4. Pro. Ich.
 spent most of the time at home, a decoration was ongoing
 ### 4.1 What I did in the past
@@ -11,10 +13,10 @@ A strategy:...
 I did a little further practice with chant items, and checked the original, found out quite a lot of mistakes like genre and mode
 Solution:(with Anna): make a relation with mode and tonality, that is about the work or Simple Knowledge Organization System.
 Questions: How can I reconcile with the property other than the property values?
-
+WikiData is a mess!? The property has even no domain and range.
+#### 4.1.2 I as an external editor reviewed an article commissioned by a magazine called _Digital Humanities_ in my home country.
 #### 4.1.2. Further "onboarding study"
-##### 4.1.2.2 Mac: Terminal study with git, git hub
-I finish a whole process of git hub training, like how to synchronize the fork files with the DDMAL version, the local files with the fork and some "shortcut keys" or commands like push request request, pull request. . It' complicated but rigorous. To conclude, I think it would better help me get engaged with the technical cooperation in our lab.
+##### 4.1.2.2 review the terminal operation
 ##### 4.1.2.3 Django, get further familiarized to that. My purpose: just to read not to grasp the skills of that.
 #### 4.1.3  Further understanding/playing with CantusDB
 Regarding to get fully familiar with the schema of CantusDB, I make a parallel comparison among Django models, the model instructions of our git hub web pages and the webpages of CantusDB. 
