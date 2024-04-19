@@ -3,7 +3,7 @@ Questions:
 2. to program codes to output json-ld is taking a roundabout course cuz virtuoso can do that<br>
 3. how to get other class of Cantus?(for json-ld reason)<br>
 > if i have a lot of classes(entities)(1.chants 2.sources) to reconcile in a DB, it would be hard?! If it is only one spreadsheet, that would be easy
-> should I need to know the python coding about transfering a csv to json-ld
+> should I need to know the python coding about transfering a csv to json-ld?
 4. how to install a package called at the beginning<br>
 5. R2RML
 6. staging virtuoso
