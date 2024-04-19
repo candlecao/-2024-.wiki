@@ -9,9 +9,9 @@ As to the converting, I may know another language: R2RML
 amazing: a real time mapping between relational database and RDF database: you add data to relational database, and you can query with SPARQL
 A strategy:...
 #### 4.1.2 OpenRefine
-I did a little further practice with "chant" items, and checked the original, found (out) quite a lot of mistakes in fields like Genre and Mode:
-Wiki data is more of a "word-entry dictionary" rather than a "concept" dictionary
-Solution:(with Anna): make a relation with mode and tonality, that is about the work or Simple Knowledge Organization System.
+I did a little further practice with "chant" items, and checked the original, found (out) quite a lot of mistakes in fields like Genre and Mode:<br>
+Wiki data is more of a "word-entry dictionary" rather than a "concept" dictionary<br>
+Solution:(with Anna): make a relation with mode and tonality, that is about dc:relation, (the work or Simple Knowledge Organization System)
 Questions: How can I reconcile with the property other than the property values?
 WikiData is a mess!? The property has even no domain and range.
 #### 4.1.2 I as an external editor reviewed an article commissioned by a magazine called _Digital Humanities_ in my home country.
