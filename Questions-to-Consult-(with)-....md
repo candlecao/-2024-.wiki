@@ -1,7 +1,6 @@
 to program to output json-ld is taking a roundabout course cuz virtuoso can do that..
-how to install a package?
+how to install a package called at the beginning?
 ## 4. Pro. Ich.
-spent most of the time at home, a decoration was ongoing
 ### 4.1 What I did in the past
 #### 4.1.1 Virtuoso
 I spent most time on virtuoso:
@@ -9,8 +8,9 @@ I can upload, dump. Relational database To Linked Data, and almost convert the s
 As to the converting, I may know another language: R2RML
 amazing: a real time mapping between relational database and RDF database: you add data to relational database, and you can query with SPARQL
 A strategy:...
-#### 4.1.1 OpenRefine
-I did a little further practice with chant items, and checked the original, found out quite a lot of mistakes like genre and mode
+#### 4.1.2 OpenRefine
+I did a little further practice with "chant" items, and checked the original, found (out) quite a lot of mistakes in fields like Genre and Mode:
+Wiki data is more of a "word-entry dictionary" rather than a "concept" dictionary
 Solution:(with Anna): make a relation with mode and tonality, that is about the work or Simple Knowledge Organization System.
 Questions: How can I reconcile with the property other than the property values?
 WikiData is a mess!? The property has even no domain and range.
