@@ -1,5 +1,6 @@
-to program to output json-ld is taking a roundabout course cuz virtuoso can do that..
-how to install a package called at the beginning?
+to program to output json-ld is taking a roundabout course cuz virtuoso can do that..<br>
+how to install a package called at the beginning?<br>
+Questions: How can I reconcile with the property other than the property values?<br>
 ## 4. Pro. Ich.
 ### 4.1 What I did in the past
 #### 4.1.1 Virtuoso
@@ -12,12 +13,20 @@ A Retrospection of/Strategy:...
 
 #### 4.1.2 OpenRefine
 I did a little further practice with "chant" items of CantusDB, and checked the reconciled version on git hub; found (out) quite some mistakes in fields like Genre and Mode:<br>
-> Wiki data is more of a "word-entry dictionary" rather than a "concept" dictionary, which makes it less professional in terms of musicology<br>
-Solution:(with Anna): make a relation with mode and tonality, that is about dc:relation, (the work or Simple Knowledge Organization System)
-Questions: How can I reconcile with the property other than the property values?
-WikiData is a mess!? The property has even no domain and range.
-#### 4.1.2 I as an external editor reviewed an article commissioned by a magazine called _Digital Humanities_ in my home country.
-#### 4.1.2 Two interviews
+Mode->Solution:(with Anna): make a relation with mode and tonality, that is about dc:relation, (the work or Simple Knowledge Organization System)<br>
+> Wiki data is more of a "word-entry dictionary" rather than a "concept" dictionary, which might make it less professional in terms of musicology<br>
+>> WikiData is a mess!? Some of the properties have even no domain and range.<br>
+
+#### 4.1.2 In my leisured time: I, was an external editor, reviewed an article commissioned by a magazine called _Digital Humanities_ in my home country. The article is about some Chinese music's linked data.
+#### 4.1.3 Two interviews
+1. One of my domestic tutors about some advice about linked data<br>
+2. An engineer: consulted with him about the use the vision recgocnizaiton of chatGPT 4.0. I used it a little.
+
+***
+
+### Daily Lifes and Questions:
+I was 
+
 #### 4.1.2. Further "onboarding study"
 ##### 4.1.2.2 review the terminal operation
 ##### 4.1.2.3 Django, get further familiarized to that. My purpose: just to read not to grasp the skills of that.
