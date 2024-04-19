@@ -1,10 +1,10 @@
 Questions: 
-how can I reconcile with the property other than the property values?<br>
-to program to output json-ld is taking a roundabout course cuz virtuoso can do that<br>
-how to get other class of Cantus?(for json-ld reason)<br>
-how to install a package called at the beginning?<br>
-
-who is most proficient in SQL
+1. how can I reconcile with the property other than the property values?<br>
+2. to program codes to output json-ld is taking a roundabout course cuz virtuoso can do that<br>
+3. how to get other class of Cantus?(for json-ld reason)<br>
+4. how to install a package called at the beginning<br>
+5. R2RML
+5. who is most proficient in SQL
 ## 4. Pro. Ich.
 ### 4.1 What I did in the past
 #### 4.1.1 Virtuoso
