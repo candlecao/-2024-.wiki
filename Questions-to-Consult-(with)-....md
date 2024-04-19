@@ -10,7 +10,7 @@ rdb2rdf
 5. staging virtuoso
 6. who is most proficient in SQL’d database, and the query lan？
 col.
-7. What is Lea's tel.
+7. What is Lea's tel./tax **r**eduction
 
 ## 4. Pro. Ich.
 ### 4.1 What I did in the past
