@@ -1,8 +1,17 @@
 ## 4. Pro. Ich.
 spent most of the time at home, a decoration was ongoing
 ### 4.1 What I did in the past
-#### 4.1.1. OpenRefine
-Learned some further skills of OpenRefine like facet/filter, and basically find the way to get the URI from wikidata to my local items, and how to more accurately realize data reconciliation.
+#### 4.1.1 Virtuoso
+I spent most time on virtuoso:
+I can upload, dump. Relational database To Linked Data, and almost convert the schema to ontology correctly.
+As to the converting, I may know another language: R2RML
+amazing: a real time mapping between relational database and RDF database: you add data to relational database, and you can query with SPARQL
+A strategy:...
+#### 4.1.1 OpenRefine
+I did a little further practice with chant items, and checked the original, found out quite a lot of mistakes like genre and mode
+Solution:(with Anna): make a relation with mode and tonality, that is about the work or Simple Knowledge Organization System.
+Questions: How can I reconcile with the property other than the property values?
+
 #### 4.1.2. Further "onboarding study"
 ##### 4.1.2.2 Mac: Terminal study with git, git hub
 I finish a whole process of git hub training, like how to synchronize the fork files with the DDMAL version, the local files with the fork and some "shortcut keys" or commands like push request request, pull request. . It' complicated but rigorous. To conclude, I think it would better help me get engaged with the technical cooperation in our lab.
