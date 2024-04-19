@@ -5,6 +5,7 @@ Questions:
 > should I need to know the python coding about transfering a csv to json-ld?
 >> to program codes to output json-ld is taking a roundabout course cuz virtuoso can do that<br>
 3. how to install a package called at the beginning<br>
+rdb2rdf
 4. R2RML; about Von
 5. staging virtuoso
 6. who is most proficient in SQL’d database, and the query lan？
