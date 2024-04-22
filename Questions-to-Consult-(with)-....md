@@ -1,5 +1,7 @@
 Questions Since Apr 22:
-1. 
+1. I Checked the reconciled CantusDB, found the finalis field only matches an entity rather than a property. Please see: 
+"finalis": "wd:Q4484726" from the @context of json.
+
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
 2. how to get other class of Cantus?(for json-ld reason)<br>
