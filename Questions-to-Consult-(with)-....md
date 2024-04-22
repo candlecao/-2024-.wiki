@@ -1,6 +1,6 @@
 Questions Since Apr 22:
 1. I Checked the reconciled CantusDB, found the "finalis" field only matches an entity(Q) rather than a property(P). Please see: 
-"finalis": "wd:Q4484726" from the @context of json. Then why not add the entity ID of finalis?!
+"finalis": "wd:Q4484726" from the @context of json. Then why not also complement the entity ID of finalis?!
 
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
