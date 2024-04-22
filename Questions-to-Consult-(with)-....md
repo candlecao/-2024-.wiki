@@ -106,8 +106,8 @@ Who in our lab is most professional in preliminary knowledge of database tech, w
 
 # Hi Professor Ich, please don't have to read below:
 ## 1. Hanwen Zhang 张瀚文
-### 1.1 How to export data into the format of "turtle" from virtuoso?
-> Actually i tried successfully before, but failed now<br>
+### 1.1 How to install a package called rdb2rdf? 
+According to hint of [OpenLink Virtuoso Walkthrough / Tutorial](https://www.youtube.com/watch?v=A8gVp1Wjmso), the user should install it.
 ### 1.2 Can u make examples of "Sponge"?(referring to context of Openlink Virtuoso for LinkedMusic, Hong Van Pham, Hanwen Zhang; [Openlink Vir for LinkedM](https://linkedmusic.ca/pdfs/Virtuoso%20-%20LinkedMusic%20Project.pdf))
 ### 1.3 Could u please demonstrate--how to retrieve & convert data into JSON-LD format with respect to [linkedmusic-datalake](https://github.com/DDMAL/linkedmusic-datalake)
 ### 1.4 _We have a staging Virtuoso instance running at [http://virtuoso.staging.simssa.ca/](http://virtuoso.staging.simssa.ca/). A McGill VPN is needed._ 
