@@ -2,6 +2,8 @@ Questions Since Apr 22:
 1. I Checked the reconciled CantusDB, found the "finalis" field only matches an entity(Q) rather than a property(P). Please see: 
 "finalis": "wd:Q4484726" from the @context of json. Then why not also complement the entity ID of finalis?!
 2. The questions in Von's handed-over templates shared by Ich. ("[Data Processing and Reconciliation](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://linkedmusic.ca/pdfs/Data%20Procession%20and%20Reconciliation%20-%20Hong%20Van%20Pham.pdf)" etc.)
+3. Do you have some successful instance(s) that is mapping a schema into an ontology?
+4. Von: How to install "rdb2rdf" as a package to virtuoso(or is that indispensable)?
 
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
