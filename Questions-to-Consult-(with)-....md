@@ -22,8 +22,8 @@ Questions Since Apr 22:
 >> eg: The property cantus_id is given the url <https://cantusdatabase.org/about/id-numbers>.
 > 2. But those datas(neither reconciled nor redefined) r already dumped into Virtuoso. How could we find them!?<br>--to be solved by Junjun
 >> eg: simssadb:<br> 
->>> "sacred_or_secular"
->>> "files" -?
+>>> "sacred_or_secular", "file_type"...
+>>> "files":redefined by <https://db.simssa.ca/files/>, but why in an in direct way?!
 
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
