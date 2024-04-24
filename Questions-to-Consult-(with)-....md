@@ -25,6 +25,7 @@ Questions Since Apr 22:
 >>> "sacred_or_secular", "file_type"...
 >>> "files":redefined by <https://db.simssa.ca/files/>, but why in an in direct way?!:
 >>>> "files": "simssadb_file" <- "simssadb_file": "https://db.simssa.ca/files/"<br>
+
 >> eg: musicBrainz:<br>
 >>> "trackNumber"
 
