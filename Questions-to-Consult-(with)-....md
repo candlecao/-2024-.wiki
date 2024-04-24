@@ -15,7 +15,7 @@ Questions Since Apr 22:
 
 7. Could you please give a general introduction of the handed-over files from Von?
 > especially about MusicBrainz
->> I used one for uploading to Virtuoso. That is from path jsonld/re-expansion_approach/restructure.json.
+>> I used one for uploading to Virtuoso. That one is from path jsonld/re-expansion_approach/restructure.json.
 
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
