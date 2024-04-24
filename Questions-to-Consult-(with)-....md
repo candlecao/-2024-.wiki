@@ -8,8 +8,8 @@ Questions Since Apr 22:
 6. Why seemingly can I not get the right csv data after importing json-ld to open refine?
 > For instance, importing the initial_compact.jsonld.
 >> the first layer of it: @types--MusicRelease
-> How to import a Json-ld file smoothly into openRefine?
->> @context
+> How to import a suite of Json-ld files smoothly into openRefine?
+>> The suite consists of two, one of which is the @context
 
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
