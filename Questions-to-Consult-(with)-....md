@@ -18,8 +18,9 @@ Questions Since Apr 22:
 >> I used one for uploading to Virtuoso. That one is from path jsonld/re-expansion_approach/restructure.json.
 
 8. For those entities&attributes not able to be reconciled with WikiData or other Ontologies such as schema.org, we can't query via SPARQL. How would we deal with those?
-> We have to define the IRI for them, so ontology is needed.
-
+> 1. We have to define the IRI for them, so ontology is needed.<br>
+> 2. But those datas(not reconciled) r already dumped into Virtuoso. How could we find them!?<br>
+>> ...
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
 2. how to get other class of Cantus?(for json-ld reason)<br>
