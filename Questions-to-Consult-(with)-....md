@@ -17,6 +17,9 @@ Questions Since Apr 22:
 > especially about MusicBrainz
 >> I used one for uploading to Virtuoso. That one is from path jsonld/re-expansion_approach/restructure.json.
 
+8. For those entities&attributes not able to be reconciled with WikiData or other Ontologies such as schema.org, we can't query via SPARQL. How would we deal with those?
+> We have to define the IRI for them, so ontology is needed.
+
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
 2. how to get other class of Cantus?(for json-ld reason)<br>
