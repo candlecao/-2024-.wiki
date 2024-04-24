@@ -23,7 +23,8 @@ Questions Since Apr 22:
 > 2. But those datas(neither reconciled nor redefined) r already dumped into Virtuoso. How could we find them!?<br>--to be solved by Junjun
 >> eg: simssadb:<br> 
 >>> "sacred_or_secular", "file_type"...
->>> "files":redefined by <https://db.simssa.ca/files/>, but why in an in direct way?!
+>>> "files":redefined by <https://db.simssa.ca/files/>, but why in an in direct way?!:
+>>>> "files": "simssadb_file" <- "simssadb_file": "https://db.simssa.ca/files/"
 
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
