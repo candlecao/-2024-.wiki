@@ -11,7 +11,9 @@ Questions Since Apr 22:
 >> the first layer of it: @types--MusicRelease<br>
 
 > How to import a suite of Json-ld files smoothly into openRefine?<br>
->> The suite consists of two, one of which is the @context.
+>> The suite consists of two, one of which is the @context.<br>
+
+7. Could you please give a general introduction of the handed-over files from Von?
 
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
