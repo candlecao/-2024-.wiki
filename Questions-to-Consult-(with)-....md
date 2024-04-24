@@ -21,6 +21,7 @@ Questions Since Apr 22:
 > 1. We have to define the IRI for them, so ontology is needed.<br>
 > 2. But those datas(not reconciled) r already dumped into Virtuoso. How could we find them!?<br>
 >> ...
+
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
 2. how to get other class of Cantus?(for json-ld reason)<br>
