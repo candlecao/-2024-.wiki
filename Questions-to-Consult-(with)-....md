@@ -21,7 +21,9 @@ Questions Since Apr 22:
 > 1. We have to redefine the IRI for them, **so ontology is needed, and actually you have been doing that!**<br>
 >> eg: The property cantus_id is given the url <https://cantusdatabase.org/about/id-numbers>.
 > 2. But those datas(neither reconciled nor redefined) r already dumped into Virtuoso. How could we find them!?<br>--to be solved by Junjun
->> ...
+>> eg: simssadb:<br> 
+>>> "sacred_or_secular"
+>>> "files" -?
 
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
