@@ -14,6 +14,8 @@ Questions Since Apr 22:
 >> The suite consists of two, one of which is the @context.<br>
 
 7. Could you please give a general introduction of the handed-over files from Von?
+> especially about MusicBrainz
+>> I used one for uploading to Virtuoso. That is from path jsonld/re-expansion_approach/restructure.json.
 
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
