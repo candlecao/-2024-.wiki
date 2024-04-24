@@ -5,6 +5,10 @@ Questions Since Apr 22:
 3. Do you have some successful instance(s) that is mapping a schema into an ontology?
 4. Von: How to install "rdb2rdf" as a package to virtuoso(or is that indispensable)?
 5. Some r already using Schema.org. For them, shall we still reconcile with wiki?
+6. Why seemingly can I not get the right csv data after importing json-ld to open refine?
+> For instance, importing the initial_compact.jsonld.
+>> the first layer of it: @types--MusicRelease
+
 
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
