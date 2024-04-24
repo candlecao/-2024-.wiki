@@ -8,6 +8,7 @@ Questions Since Apr 22:
 6. Why seemingly can I not get the right csv data after importing json-ld to open refine?
 > For instance, importing the initial_compact.jsonld.<br>
 >> the first layer of it: @types--MusicRelease<br>
+
 > How to import a suite of Json-ld files smoothly into openRefine?<br>
 >> The suite consists of two, one of which is the @context.
 
