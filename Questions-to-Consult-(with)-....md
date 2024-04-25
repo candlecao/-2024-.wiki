@@ -29,6 +29,8 @@ Questions Since Apr 22:
 >> eg: musicBrainz:<br>
 >>> "trackNumber"
 
+9. In WikiData, is P31(wdt:instance of) equivalent of rdf:instanceOf(?); is P279(wdt:subclass of) equivalent of rdfs:subClassOf?
+
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
 2. how to get other class of Cantus?(for json-ld reason)<br>
