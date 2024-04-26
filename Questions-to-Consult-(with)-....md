@@ -3,6 +3,7 @@ reviewed slides / almost all the work done by Von<br>
 (Go) on to review the other two databases: SimssaDB & MusicBrainz, the schemas, and did some further reconciliation
 > schema.org
 
+--more comprehensive understanding on LinkedMusic Project
 further operation (with)... did some further research on Virtuoso, like query among different databases
 interviewed a trainee whose name Yueqiao
 > his interest in mainly composition, performance with music tech<br>
@@ -54,12 +55,13 @@ We have been doing the ontology stuff all along, for example, an @context associ
 
 6. about the process regarding musicBrainz
 > Some r already using Schema.org. For them, shall we still reconcile with wiki?<br>
-> Has MusicBrainz since originally mapped with Schema.org?
+> Has MusicBrainz since originally been mapped with Schema.org?
 
 7. For those entities&attributes not able to be reconciled with WikiData or other Ontologies such as schema.org, we can't query via SPARQL. How would we deal with those?
 > 7.1 We have to redefine the IRI for them, **so ontology is needed, and actually you have been doing that!**<br>
->> eg: The property cantus_id is given the url <https://cantusdatabase.org/about/id-numbers>.
-> 7.2 But those datas(neither reconciled nor redefined) r already dumped into Virtuoso. How could we find them!?<br>--to be solved by Junjun
+>> eg: The property cantus_id is given the url <https://cantusdatabase.org/about/id-numbers>.<br>
+
+> 7.2 But those datas(neither reconciled nor redefined) r already dumped into Virtuoso. How could we find them!?<br>--to be solved by Junjun<br>
 >> eg: simssadb:<br> 
 >>> "sacred_or_secular", "file_type"...
 >>> "files": redefined by <https://db.simssa.ca/files/>, but why in an in direct way?!:
