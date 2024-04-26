@@ -33,20 +33,20 @@ We have been doing the ontology stuff all along, for example, an @context associ
 
 3. Do you have some successful instance(s) that is mapping our datas plus schema into lined datas plus ontology?
 4. Von: 
-> 4.1 How to install "rdb2rdf" as a package to virtuoso(or is that indispensable)?
+> 4.1 How to install "rdb2rdf" as a package to virtuoso(or is that indispensable)?<br>
 > 4.2 Have you ever successfully uploaded an intact SQL DB to Virtuoso?
 >> If have, ...
 
 > 4.3 about the process regarding musicBrainz
 
-> Why seemingly can I not get the right csv data after importing json-ld to open refine?
+> 4.4 Why seemingly can I not get the right csv data after importing json-ld to open refine?
 >> For instance, importing the initial_compact.jsonld.<br>
 >>> the first layer of it: @types--MusicRelease<br>
 
 >> How to import a suite of Json-ld files smoothly into openRefine?<br>
 >>> The suite consists of two, one of which is the @context.<br>
 
-> 4.4 R2RML--is it indispensable?--to be learned?<br>
+> 4.5 R2RML--is it indispensable?--to be learned?<br>
 5. --Some r already using Schema.org. For them, shall we still reconcile with wiki?
 
 7. Could you please give a general introduction of the handed-over files from Von?
