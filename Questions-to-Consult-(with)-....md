@@ -39,7 +39,9 @@ We have been doing the ontology stuff all along, for example, an @context associ
 
 9. In WikiData, is P31(wdt:instance of) equivalent of rdf:instanceOf(?); is P279(wdt:subclass of) equivalent of rdfs:subClassOf?<br>
 10. R2RML to be learned?
+11. Has MusicBrainz since originally mapped with Schema.org?
 
+(IIIF)
 
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
