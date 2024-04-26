@@ -5,8 +5,8 @@ review almost all the work done by Von<br>
 
 further operation (with)... did some further research on Virtuoso, like query among different databases
 interviewed a trainee whose name Yueqiao
-> his interest in mainly composition, performance with music tech
-> his motive is for his master's degree, possibly skipping to above
+> his interest in mainly composition, performance with music tech<br>
+> his motive is for his master's degree, possibly skipping to above<br>
 > not quite familiar with python or noSQL, linked data
  
 sum up questions:...about specific and process
