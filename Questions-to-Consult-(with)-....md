@@ -75,6 +75,7 @@ We have been doing the ontology stuff all along, for example, an @context associ
 > WikiData may have also re-used other ontologies like rdfs, schema.org.
 > Is P31(wdt:instance of) equivalent of rdf:instanceOf(?); is P279(wdt:subclass of) equivalent of rdfs:subClassOf?<br>
 
+9. Apply for 2 day's leave.
 
 (IIIF)
 
