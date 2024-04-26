@@ -1,3 +1,14 @@
+What I did:
+review almost all the work done by Von
+(Go) on to review the other two databases: SimssaDB & MusicBrainz, the schemas, and did some further reconciliation
+> schema.org
+
+further interaction with... did some further research on Virtuoso, like query among different databases
+interviewed a trainee
+sum up questions
+
+***
+
 Topic: Only with ontology can you execute SPARQL query in virtuoso; even we have different ontologies, which doesn't matter, we can still use ChatGPT between our virtuoso database and the users to facilitate Music Info Retrieval.<br> 
 We have been doing the ontology stuff all along, for example, an @context associated file is an ontology vocabulary.
 
