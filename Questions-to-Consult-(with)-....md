@@ -33,20 +33,26 @@ We have been doing the ontology stuff all along, for example, an @context associ
 
 3. Do you have some successful instance(s) that is mapping our datas plus schema into lined datas plus ontology?
 4. Von: 
-> How to install "rdb2rdf" as a package to virtuoso(or is that indispensable)?
-> Have you ever successfully uploaded an intact SQL DB to Virtuoso?
+> 4.1 How to install "rdb2rdf" as a package to virtuoso(or is that indispensable)?
+> 4.2 Have you ever successfully uploaded an intact SQL DB to Virtuoso?
 >> If have, ...
 
-> about the process regarding musicBrainz
-5. Some r already using Schema.org. For them, shall we still reconcile with wiki?
-6. Why seemingly can I not get the right csv data after importing json-ld to open refine?
-> For instance, importing the initial_compact.jsonld.<br>
->> the first layer of it: @types--MusicRelease<br>
+> 4.3 about the process regarding musicBrainz
 
-> How to import a suite of Json-ld files smoothly into openRefine?<br>
->> The suite consists of two, one of which is the @context.<br>
+> Why seemingly can I not get the right csv data after importing json-ld to open refine?
+>> For instance, importing the initial_compact.jsonld.<br>
+>>> the first layer of it: @types--MusicRelease<br>
+
+>> How to import a suite of Json-ld files smoothly into openRefine?<br>
+>>> The suite consists of two, one of which is the @context.<br>
+
+> 4.4 R2RML--is it indispensable?--to be learned?<br>
+5. --Some r already using Schema.org. For them, shall we still reconcile with wiki?
 
 7. Could you please give a general introduction of the handed-over files from Von?
+> Slide: Data Processing and Reconciliation
+>> about Page"Choosing the central entity"
+
 > especially about MusicBrainz
 >> I used one for uploading to Virtuoso. That one is from path jsonld/re-expansion_approach/restructure.json.
 
@@ -63,7 +69,7 @@ We have been doing the ontology stuff all along, for example, an @context associ
 >>> "trackNumber"
 
 9. In WikiData, is P31(wdt:instance of) equivalent of rdf:instanceOf(?); is P279(wdt:subclass of) equivalent of rdfs:subClassOf?<br>
-10. R2RML to be learned?
+
 11. Has MusicBrainz since originally mapped with Schema.org?
 
 (IIIF)
