@@ -52,6 +52,8 @@ We have been doing the ontology stuff all along, for example, an @context associ
 >>> The suite consists of two, one of which is the @context.<br>
 
 > 5.4 R2RML--is it indispensable?--to be learned?<br>
+> 5.5 re-reconciliation from the ppt _Data Processing and Recondiliation_(p.18)<br>
+> 5.6 automation (p.19)
 
 6. about the process regarding musicBrainz
 > Some r already using Schema.org. For them, shall we still reconcile with wiki?<br>
@@ -72,10 +74,12 @@ We have been doing the ontology stuff all along, for example, an @context associ
 
 8. In WikiData:
 > [WikiProject Music](https://www.wikidata.org/wiki/Wikidata:WikiProject_Music)<br>
+>> pp.4-5 of _Wikidata and Openrefine MGoldman_
 > WikiData may have also re-used other ontologies like rdfs, schema.org.
 > Is P31(wdt:instance of) equivalent of rdf:instanceOf(?); is P279(wdt:subclass of) equivalent of rdfs:subClassOf?<br>
 
 9. Apply for 2 day's leave.
+10. Protege.
 
 (IIIF)
 
