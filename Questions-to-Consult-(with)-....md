@@ -30,7 +30,8 @@ Questions Since Apr 22:
 >>> "trackNumber"
 
 9. In WikiData, is P31(wdt:instance of) equivalent of rdf:instanceOf(?); is P279(wdt:subclass of) equivalent of rdfs:subClassOf?<br>
-10. Why can I sometimes not delete a relational database in virtuoso?(Database/SQL Database Objects)
+10. R2RML to be learned?
+
 
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
