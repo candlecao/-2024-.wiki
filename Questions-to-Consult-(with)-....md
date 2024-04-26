@@ -53,7 +53,8 @@ We have been doing the ontology stuff all along, for example, an @context associ
 > 5.4 R2RML--is it indispensable?--to be learned?<br>
 
 6. about the process regarding musicBrainz
-> Some r already using Schema.org. For them, shall we still reconcile with wiki?
+> Some r already using Schema.org. For them, shall we still reconcile with wiki?<br>
+> Has MusicBrainz since originally mapped with Schema.org?
 
 7. For those entities&attributes not able to be reconciled with WikiData or other Ontologies such as schema.org, we can't query via SPARQL. How would we deal with those?
 > 7.1 We have to redefine the IRI for them, **so ontology is needed, and actually you have been doing that!**<br>
@@ -67,9 +68,9 @@ We have been doing the ontology stuff all along, for example, an @context associ
 >> eg: musicBrainz:<br>
 >>> "trackNumber"
 
-8. In WikiData, is P31(wdt:instance of) equivalent of rdf:instanceOf(?); is P279(wdt:subclass of) equivalent of rdfs:subClassOf?<br>
-
-9. Has MusicBrainz since originally mapped with Schema.org?
+8. In WikiData:
+> Project about Music...
+> Is P31(wdt:instance of) equivalent of rdf:instanceOf(?); is P279(wdt:subclass of) equivalent of rdfs:subClassOf?<br>
 
 
 (IIIF)
