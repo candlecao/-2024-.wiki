@@ -5,7 +5,8 @@ Questions Since Apr 22:
 3. Do you have some successful instance(s) that is mapping a schema into an ontology?
 4. Von: How to install "rdb2rdf" as a package to virtuoso(or is that indispensable)?
 > Have you ever successfully uploaded an intact SQL DB to Virtuoso?
->> If have, ...<br>
+>> If have, ...
+
 > about the process regarding musicBrainz
 5. Some r already using Schema.org. For them, shall we still reconcile with wiki?
 6. Why seemingly can I not get the right csv data after importing json-ld to open refine?
