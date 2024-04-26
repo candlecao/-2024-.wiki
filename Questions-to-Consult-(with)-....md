@@ -30,36 +30,35 @@ We have been doing the ontology stuff all along, for example, an @context associ
 1. I Checked the reconciled CantusDB, found the "finalis" field only matches an entity(Q) rather than a property(P). Please see: 
 "finalis": "wd:Q4484726" from the @context of json. Then why not also complement the entity ID of finalis?!
 2. The questions in Von's handed-over slides shared by Ich. ("[Data Processing and Reconciliation](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://linkedmusic.ca/pdfs/Data%20Procession%20and%20Reconciliation%20-%20Hong%20Van%20Pham.pdf)" etc.)
-
-3. Do you have some successful instance(s) that is mapping our datas plus schema into lined datas plus ontology?
-4. Von: 
-> 4.1 How to install "rdb2rdf" as a package to virtuoso(or is that indispensable)?<br>
-> 4.2 Have you ever successfully uploaded an intact SQL DB to Virtuoso?
->> If have, ...
-
-> 4.3 about the process regarding musicBrainz
-
-> 4.4 Why seemingly can I not get the right csv data after importing json-ld to open refine?
->> For instance, importing the initial_compact.jsonld.<br>
->>> the first layer of it: @types--MusicRelease<br>
-
->> How to import a suite of Json-ld files smoothly into openRefine?<br>
->>> The suite consists of two, one of which is the @context.<br>
-
-> 4.5 R2RML--is it indispensable?--to be learned?<br>
-5. --Some r already using Schema.org. For them, shall we still reconcile with wiki?
-
-7. Could you please give a general introduction of the handed-over files from Von?
+3. Could you please give a general introduction of the handed-over files from Von?
 > Slide: Data Processing and Reconciliation
 >> about Page"Choosing the central entity"
 
 > especially about MusicBrainz
 >> I used one for uploading to Virtuoso. That one is from path jsonld/re-expansion_approach/restructure.json.
 
-8. For those entities&attributes not able to be reconciled with WikiData or other Ontologies such as schema.org, we can't query via SPARQL. How would we deal with those?
-> 1. We have to redefine the IRI for them, **so ontology is needed, and actually you have been doing that!**<br>
+4. Do you have some successful instance(s) that is mapping our datas plus schema into lined datas plus ontology?
+5. Von: 
+> 5.1 How to install "rdb2rdf" as a package to virtuoso(or is that indispensable)?<br>
+> 5.2 Have you ever successfully uploaded an intact SQL DB to Virtuoso?
+>> If have, ...
+
+> 5.3 Why seemingly can I not get the right csv data after importing json-ld to open refine?
+>> For instance, importing the initial_compact.jsonld.<br>
+>>> the first layer of it: @types--MusicRelease<br>
+
+>> How to import a suite of Json-ld files smoothly into openRefine?<br>
+>>> The suite consists of two, one of which is the @context.<br>
+
+> 5.4 R2RML--is it indispensable?--to be learned?<br>
+
+6. about the process regarding musicBrainz
+> Some r already using Schema.org. For them, shall we still reconcile with wiki?
+
+7. For those entities&attributes not able to be reconciled with WikiData or other Ontologies such as schema.org, we can't query via SPARQL. How would we deal with those?
+> 7.1 We have to redefine the IRI for them, **so ontology is needed, and actually you have been doing that!**<br>
 >> eg: The property cantus_id is given the url <https://cantusdatabase.org/about/id-numbers>.
-> 2. But those datas(neither reconciled nor redefined) r already dumped into Virtuoso. How could we find them!?<br>--to be solved by Junjun
+> 7.2 But those datas(neither reconciled nor redefined) r already dumped into Virtuoso. How could we find them!?<br>--to be solved by Junjun
 >> eg: simssadb:<br> 
 >>> "sacred_or_secular", "file_type"...
 >>> "files": redefined by <https://db.simssa.ca/files/>, but why in an in direct way?!:
@@ -68,9 +67,10 @@ We have been doing the ontology stuff all along, for example, an @context associ
 >> eg: musicBrainz:<br>
 >>> "trackNumber"
 
-9. In WikiData, is P31(wdt:instance of) equivalent of rdf:instanceOf(?); is P279(wdt:subclass of) equivalent of rdfs:subClassOf?<br>
+8. In WikiData, is P31(wdt:instance of) equivalent of rdf:instanceOf(?); is P279(wdt:subclass of) equivalent of rdfs:subClassOf?<br>
 
-11. Has MusicBrainz since originally mapped with Schema.org?
+9. Has MusicBrainz since originally mapped with Schema.org?
+
 
 (IIIF)
 
