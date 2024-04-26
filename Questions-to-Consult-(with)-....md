@@ -1,4 +1,6 @@
 Topic: Only with ontology can you execute SPARQL query in virtuoso; even we have different ontologies, which doesn't matter, we can still use ChatGPT between our virtuoso database and the users to facilitate Music Info Retrieval. 
+We r doing the ontology stuff all along, for example, an @context associated file is an ontology vocabulary.
+
 **Questions Since Apr 22:**
 1. I Checked the reconciled CantusDB, found the "finalis" field only matches an entity(Q) rather than a property(P). Please see: 
 "finalis": "wd:Q4484726" from the @context of json. Then why not also complement the entity ID of finalis?!
