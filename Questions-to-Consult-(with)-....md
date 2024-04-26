@@ -5,7 +5,8 @@ review almost all the work done by Von
 
 further interaction with... did some further research on Virtuoso, like query among different databases
 interviewed a trainee
-sum up questions
+sum up questions:...about specific and process
+did some health insurance, banking issues, bought some clothes 
 
 ***
 
