@@ -43,6 +43,7 @@ We have been doing the ontology stuff all along, for example, an @context associ
 
 (IIIF)
 
+
 Questions: 
 1. how can I reconcile with the property other than the property values?<br>
 2. how to get other class of Cantus?(for json-ld reason)<br>
