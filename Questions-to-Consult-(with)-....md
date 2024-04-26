@@ -1,10 +1,14 @@
-What I did:
-review almost all the work done by Von
+What I did:<br>
+review almost all the work done by Von<br>
 (Go) on to review the other two databases: SimssaDB & MusicBrainz, the schemas, and did some further reconciliation
 > schema.org
 
-further interaction with... did some further research on Virtuoso, like query among different databases
-interviewed a trainee
+further operation (with)... did some further research on Virtuoso, like query among different databases
+interviewed a trainee whose name Yueqiao
+> his interest in mainly composition, performance with music tech
+> his motive is for his master's degree, possibly skipping to above
+> not quite familiar with python or noSQL, linked data
+ 
 sum up questions:...about specific and process
 did some health insurance, banking issues, bought some clothes 
 
