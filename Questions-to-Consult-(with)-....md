@@ -71,7 +71,7 @@ We have been doing the ontology stuff all along, for example, an @context associ
 >>> "trackNumber"
 
 8. In WikiData:
-> Project about Music...<br>
+> [WikiProject Music](https://www.wikidata.org/wiki/Wikidata:WikiProject_Music)<br>
 > WikiData may have also re-used other ontologies like rdfs, schema.org.
 > Is P31(wdt:instance of) equivalent of rdf:instanceOf(?); is P279(wdt:subclass of) equivalent of rdfs:subClassOf?<br>
 
