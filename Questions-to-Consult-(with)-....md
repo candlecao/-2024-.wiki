@@ -69,7 +69,7 @@ We have been doing the ontology stuff all along, for example, an @context associ
 >>> "trackNumber"
 
 8. In WikiData:
-> Project about Music...
+> Project about Music...<br>
 > Is P31(wdt:instance of) equivalent of rdf:instanceOf(?); is P279(wdt:subclass of) equivalent of rdfs:subClassOf?<br>
 
 
