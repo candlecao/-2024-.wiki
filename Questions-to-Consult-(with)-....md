@@ -203,6 +203,7 @@ How to usually operate on virtuoso as installed?
 ## 2. Jacob
 ### 2.0 Can u export only the schema data in format of .sql to me?
 ### 2.1 Shall we start with(Could u please introduce) a case to showcase the use of github like [virtuoso-opensource](https://github.com/openlink/virtuoso-opensource)
+> What's the difference between above this and that of my virtuoso in docker?
 ### 2.2 (Apr 6) Can i take over the project files(engineering files) of CantusDB?
 > So as to go through it with Django
 ### 2.3 Is https://arbutus.cloud.computecanada.ca/auth/login/?next=/project/containers/container/cantusdb/database%2520dumps for dumping cantus database?
