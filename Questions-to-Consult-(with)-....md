@@ -181,8 +181,6 @@ You talked about "Wikidata Reconciliation API".--Professor Ichiro told me that d
 6. Von(? not sure of her name)--can i find her personally?
 > In cantusdb.jsonld, there is a snippet '"database": "cantusdb:",'--what does the last ":" mean?<br>
 7. Docker: need help
-##### 4.4.1 Did u intentionally assign Jacob to tech-assist me?
-Who in our lab is most professional in preliminary knowledge of database tech, whom i want to refer to for help?
 
 ***
 
@@ -203,7 +201,7 @@ Where to see "See more on what I did with SIMSSADB"<br>
 ***
 How to usually operate on virtuoso as installed?
 ## 2. Jacob
-### 2.0 Can u export the data of cantusDB to me as early?
+### 2.0 Can u export only the schema data in format of .sql to me?
 ### 2.1 Shall we start with(Could u please introduce) a case to showcase the use of github like [virtuoso-opensource](https://github.com/openlink/virtuoso-opensource)
 ### 2.2 (Apr 6) Can i take over the project files(engineering files) of CantusDB?
 > So as to go through it with Django
