@@ -57,7 +57,7 @@ We have been doing the ontology stuff all along, for example, an @context associ
 
 6. about the process regarding musicBrainz
 > Some r already using Schema.org. For them, shall we still reconcile with wiki?<br>
-> Has MusicBrainz since originally been mapped with Schema.org?
+>> Has MusicBrainz since originally been mapped with Schema.org?
 
 7. For those entities&attributes not able to be reconciled with WikiData or other Ontologies such as schema.org, we can't query via SPARQL. How would we deal with those?
 > 7.1 We have to redefine the IRI for them, **so ontology is needed, and actually you have been doing that!**<br>
