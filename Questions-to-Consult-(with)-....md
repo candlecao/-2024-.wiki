@@ -204,15 +204,19 @@ How to usually operate on virtuoso as installed?
 ### 2.0 Can u export only the schema data in format of .sql to me?
 ### 2.1 Shall we start with(Could u please introduce) a case to showcase the use of github like [virtuoso-opensource](https://github.com/openlink/virtuoso-opensource)
 > What's the difference of installation between above this and that associated with my virtuoso in docker?
-### 2.2 (Apr 6) Can i take over the project files(engineering files) of CantusDB?
+### 2.2 Tutorial of OpenLink Virtuoso
+> The learning of a database
+>> ODBC JDBC
+### 2.3 (Apr 6) Can i take over the project files(engineering files) of CantusDB?
 > So as to go through it with Django
-_### 2.3 Is https://arbutus.cloud.computecanada.ca/auth/login/?next=/project/containers/container/cantusdb/database%2520dumps for dumping cantus database?_
+
 ### 2.4 PostgreSQL
 Can it have the visualization of Schemas?
 ### 2.5 About [installing R2RML package](https://vos.openlinksw.com/owiki/wiki/VOS/VirtConductorR2RMLImport)
 ### 2.6 About how to use the Stardog RDF Grammar
 > Embedded is also another terminal.<br>
 
+_### 2.* Is https://arbutus.cloud.computecanada.ca/auth/login/?next=/project/containers/container/cantusdb/database%2520dumps for dumping cantus database?_
 ## 3. Kyrie
 ### 3.1 As to [https://wikidata.reconci.link/](https://wikidata.reconci.link/), how to use the following URL in OpenRefine: [https://wikidata.reconci.link/en/api](https://wikidata.reconci.link/en/api).
 ### 3.2 How to import a json-ld into an OpenRefine?
