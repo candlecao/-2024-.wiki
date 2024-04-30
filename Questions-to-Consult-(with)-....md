@@ -213,6 +213,7 @@ How to usually operate on virtuoso as installed?
 ### 2.4 PostgreSQL
 Can it have the visualization of Schemas?
 ### 2.5 About [installing R2RML package](https://vos.openlinksw.com/owiki/wiki/VOS/VirtConductorR2RMLImport)
+> https://github.com/openlink/virtuoso-opensource
 ### 2.6 About how to use the Stardog RDF Grammar
 > Embedded is also another terminal.<br>
 ### 2.7 How to make a text file published on a page with a unique URL which others can access?
