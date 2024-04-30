@@ -215,8 +215,9 @@ Can it have the visualization of Schemas?
 ### 2.5 About [installing R2RML package](https://vos.openlinksw.com/owiki/wiki/VOS/VirtConductorR2RMLImport)
 ### 2.6 About how to use the Stardog RDF Grammar
 > Embedded is also another terminal.<br>
-
-_### 2.* Is https://arbutus.cloud.computecanada.ca/auth/login/?next=/project/containers/container/cantusdb/database%2520dumps for dumping cantus database?_
+### 2.7 How to make a text file published on a page with a unique URL which others can access?
+> like this: https://raw.githubusercontent.com/malajvan/linkedmusic-datalake/main/cantusdb/jsonld/context.jsonld
+### 2.* Is https://arbutus.cloud.computecanada.ca/auth/login/?next=/project/containers/container/cantusdb/database%2520dumps for dumping cantus database?_
 ## 3. Kyrie
 ### 3.1 As to [https://wikidata.reconci.link/](https://wikidata.reconci.link/), how to use the following URL in OpenRefine: [https://wikidata.reconci.link/en/api](https://wikidata.reconci.link/en/api).
 ### 3.2 How to import a json-ld into an OpenRefine?
