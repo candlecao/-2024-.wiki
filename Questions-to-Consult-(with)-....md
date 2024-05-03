@@ -20,6 +20,8 @@ coding skills like how to interact with a terminal...
 Questions:
 Should I operate on the staging virtuoso instead of the Docker's(for the Summer 2024 task)? 
 
+***
+
 What I did:<br>
 reviewed slides / almost all the work done by Von<br>
 (Go) on to review the other two databases: SimssaDB & MusicBrainz, the schemas, and did some further reconciliation
