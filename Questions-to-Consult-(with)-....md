@@ -1,14 +1,15 @@
 What I did(before May 3):
 official documentation, did trials about integration of data(failed & succeeded), community, packages
 Regarding to converting a CSV to RDF, which in other words is skipping Json-LD procedure:
-1. within virtuoso: R2RML
+1. within virtuoso: R2RML(RDB to RDF mapping Language)
 2. without virtuoso--succeeded: with ChatGPT's help 
-3. with Python package: _Yueqiao_ may focus on it much <br>
+3. with Python package--rdflib--to be tried: _Yueqiao_ may focus on it much. <br>
 --2.,3.--more worthy of adoption(probably)
+--All roads lead to Rome of RDF!
 * ~
 To be shared:
-1. among all the series of RDF: "turtle" format other than Json-LD
-2. ontology is throughout the whole process, and by GPT understanding ontology, it helped me program to convert CSV 
+1. among all RDF serialization formats: "turtle"（concise, compact） format other than Json-LD
+2. ontology is throughout the whole process, and by GPT understanding ontology, it has helped me program to convert CSV 
 3. Protege is a ... for operating ontology in a friendly way
 
 To respond the question of Pro. Ich.: is Minimizing the attention on ontology 
