@@ -4,6 +4,7 @@ Regarding to converting a CSV to RDF, which in other words is skipping Json-LD p
 1. within virtuoso: R2RML
 2. without virtuoso--succeeded: with ChatGPT's help 
 3. with Python package: _Yueqiao_ may focus on it much 
+* ~
 To be shared:
 1. turtle formats other than Json-LD
 2. ontology is via the whole process, and GPT understands ontology 
