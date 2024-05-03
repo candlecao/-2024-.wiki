@@ -16,8 +16,8 @@ To respond the question of Pro. Ich.: is Minimizing the attention on ontology
 
 Difficulties:
 how to customize the mapped ontologies using R2RML, since R2RML is a W3C norm language.
-coding skills like how to interact with a terminal...
-Questions:
+coding skills like how to interact with a terminal...<br>
+Questions:<br>
 Should I operate on the staging virtuoso instead of the Docker's(for the Summer 2024 task)? 
 
 ***
