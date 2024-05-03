@@ -15,7 +15,7 @@ To be shared:
 To respond the question of Pro. Ich.: is Minimizing the attention on ontology 
 
 Difficulties:
-how to customize the mapped ontologies using R2RML, since R2RML is a W3C norm
+how to customize the mapped ontologies using R2RML, since R2RML is a W3C norm language.
 coding skills like how to interact with a terminal...
 
 What I did:<br>
