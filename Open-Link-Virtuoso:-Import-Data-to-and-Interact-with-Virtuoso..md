@@ -5,13 +5,18 @@ RDB(relational database)-> flattened CSV-> reconciliation from WikiData-> json-l
 jump over "json-ld", from a flattened CSV to Virtuoso directly!<br>
 
 ## 1. Directly to Virtuoso via R2RML
-R2RML-W3C Standard, triples
+virtuoso-specific<br>
+involves "R2RML" language(triples)--W3C Standard<br>
+rely on ontology<br>
 > package:...
+
 ## 2. Use an intended package called "RDFLib" with python
+It progressed (compared to Van's coding).
 
 ## 3. With ChatGpt's reading .owl file then automatic yielding python codes
 
 --An issue on github: which is the best way?
+Some people recommend "2.".
 
 # 2. Interact with Virtuoso
 Any attribute should be mapped to an URI before it can be retrieved with SPARQL.
