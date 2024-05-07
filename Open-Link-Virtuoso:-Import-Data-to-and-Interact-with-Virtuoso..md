@@ -27,7 +27,7 @@ Named Graph
 # 3. Other Thinking and Future to Do
 ## 1. Need we use ontology on earth?
 Indeed, linkedData can only rely on RDF rather than Ontology--RDFs or Owl.<br>
-However, may we see it in another way--When a RDF data groups is created, the ontology exists objectively?
+我和Ich达成的认识的一致：However, may we see it in another way--When a RDF data groups is created, the ontology exists objectively?
 > We are not working on creating an ontology, but the mapping between a CSV(or RDB) and RDF should just go through assertion for URIs for classes, instances, properties. 
 ## 2. Sponge
 ## 3. Why not: from schema to ontology?
