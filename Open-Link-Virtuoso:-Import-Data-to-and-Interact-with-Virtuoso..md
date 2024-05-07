@@ -1,8 +1,8 @@
 # 1. Import Data to Virtuoso
-1）Before:
-RDB(relational database)-> flattened CSV-> reconciliation from WikiData-> json-ld-> Virtuoso
-2）Now:
-jump over "json-ld", from a flattened CSV to Virtuoso directly!
+1）Before:<br>
+RDB(relational database)-> flattened CSV-> reconciliation from WikiData-> json-ld-> Virtuoso<br>
+2）Now:<br>
+jump over "json-ld", from a flattened CSV to Virtuoso directly!<br>
 
 ## 1. Directly to Virtuoso via R2RML
 R2RML-W3C Standard, triples
