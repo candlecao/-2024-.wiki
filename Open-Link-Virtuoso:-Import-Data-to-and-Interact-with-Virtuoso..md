@@ -23,5 +23,7 @@ Any attribute should be mapped to an URI before it can be retrieved with SPARQL.
 
 # 3. Other Thinking and Future to Do
 ## 1. Need we use ontology on earth?
+Indeed, linkedData can only rely on RDF rather than Ontology--RDFs or Owl.
+> We are not working on creating an ontology, but the mapping between a CSV(or RDB) and RDF should just go through assertion for URIs for classes, instances, properties. 
 ## 2. Sponge
 ## 2. Why not: from schema to ontology?
