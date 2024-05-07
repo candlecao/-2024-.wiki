@@ -1,10 +1,12 @@
 # 1. Import Data to Virtuoso
 1）Before:
-RDB(relational database)-> flattened CSV-> reconciliation-> json-ld-> virtuoso
+RDB(relational database)-> flattened CSV-> reconciliation-> json-ld-> Virtuoso
 2）Now:
-jump over "json-ld"
-## 1. Directly to Virtuoso via R2RML
+jump over "json-ld", from a flattened CSV to Virtuoso directly!
 
+## 1. Directly to Virtuoso via R2RML
+R2RML-W3C Standard, triples
+> package:...
 ## 2. Use an intended package called "RDFLib" with python
 
 ## 3. With ChatGpt's reading .owl file then automatic yielding python codes
@@ -13,6 +15,7 @@ jump over "json-ld"
 
 # 2. Interact with Virtuoso
 Any attribute should be mapped to an URI before it can be retrieved with SPARQL.
+Named Graph
 ## 1. Query (with SPARQL)
 > Key Word
 > SPARQL Endpoint
