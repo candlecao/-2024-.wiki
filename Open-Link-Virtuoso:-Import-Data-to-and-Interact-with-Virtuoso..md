@@ -32,6 +32,7 @@ Linked Data/Graphs
 > reuses ontology<br>
 > yields ontology<br>
 4. needs package: https://github.com/candlecao/Virtuoso
+5. unaccomplished: URIs are not customized yet.
 
 ## 2. Use an intended package called "RDFLib" with python
 It progressed (compared to Van's coding).
