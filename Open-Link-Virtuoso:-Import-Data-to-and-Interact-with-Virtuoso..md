@@ -66,3 +66,9 @@ Indeed, linkedData can only rely on RDF rather than Ontology--RDFs or Owl.<br>
 > We are not working on creating an ontology, but the mapping between a CSV(or RDB) and RDF should just go through assertion for URIs for classes, instances, properties. 
 ## 2. Sponge
 ## 3. Why not: from schema to ontology?
+
+***
+
+Question:
+How to make an interface to input the base ontology so as to resolve the "URIs are not customized yet" question?
+Python & VSC training with the PPT 
