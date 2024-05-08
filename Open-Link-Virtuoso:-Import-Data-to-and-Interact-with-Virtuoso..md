@@ -7,6 +7,11 @@ RDB(relational database)-> flattened CSV-> reconciliation from WikiData-> json-l
 ## 1. Directly to Virtuoso via R2RML
 0. example: https://github.com/candlecao/Virtuoso
 [reconciled_cantus_01102024_updated_simplified_samples.csv](https://github.com/candlecao/Virtuoso/blob/main/reconciled_cantus_01102024_updated_simplified_samples.csv)
+Database/Import<br>
+Create Table & Import Data
+_The data is imported in table [CSV.DBA.reconciled_cantus_01102024_updated_simplified_samples_csv](http://localhost:8890/conductor/import_csv.vspx#)._
+Delete: Database/External Data Sources/**CSV**
+
 1. virtuoso-specific<br>
 2. involves "R2RML" language(triples)--W3C Standard<br>
 > R2RML: RDB to RDF Mapping Language<br>
@@ -31,7 +36,7 @@ Named Graph
 ## 1. Query (with SPARQL)
 > Key Word
 > SPARQL Endpoint
-> ISQL
+> Interface/ISQL
 > Terminal
 
 ## 2. Query different databases in virtuoso
