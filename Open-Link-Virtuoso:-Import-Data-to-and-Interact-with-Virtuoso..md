@@ -2,7 +2,7 @@
 1）Before:<br>
 RDB(relational database)-> flattened CSV-> reconciliation from WikiData-> json-ld-> Virtuoso<br>
 2）Now:<br>
-jump over "json-ld", from a flattened CSV to Virtuoso directly!<br>
+**bypass** "json-ld", from one flattened CSV to Virtuoso directly!<br>
 
 ## 1. Directly to Virtuoso via R2RML
 virtuoso-specific<br>
