@@ -11,7 +11,13 @@ Database/Import<br>
 Create Table & Import Data:<br>
 _The data is imported in table [CSV.DBA.reconciled_cantus_01102024_updated_simplified_samples_csv](http://localhost:8890/conductor/import_csv.vspx#)._<br>
 if you want to delete:<br>
-Database/External Data Sources/**CSV**
+Database/External Data Sources/**CSV**<br>
+Linked Data/Views/
+> Base URL http://localhost:8890/CSV<br>
+> Generate via Wizard<br>
+> automatically yields an ID property<br>
+> Prepare to Execute->Execute<br>
+SPARQL Query:[http://localhost:8890/CSV#](http://localhost:8890/describe/?uri=http%3A%2F%2Flocalhost%3A8890%2FCSV%23)
 
 1. virtuoso-specific<br>
 2. involves "R2RML" language(triples)--W3C Standard<br>
