@@ -35,7 +35,13 @@ Linked Data/Graphs
 5. unaccomplished: URIs are not customized yet; undistinguished properties: Some URIs are taken wrongly as strings rather than another "object". 
 
 ## 2. Use an intended package called "RDFLib" with python
+rdflib 7.0.0:<br>
+[rdflib 7.0.0](https://rdflib.readthedocs.io/en/stable/)
+2.0 example
+
+
 It progressed (compared to Van's coding).
+
 
 ## 3. With ChatGpt's reading .owl file then automatic yielding python codes
 
