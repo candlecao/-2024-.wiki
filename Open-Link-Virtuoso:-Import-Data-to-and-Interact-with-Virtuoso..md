@@ -5,10 +5,15 @@ RDB(relational database)-> flattened CSV-> reconciliation from WikiData-> json-l
 **bypass** "json-ld", from one flattened CSV to Virtuoso directly!<br>
 
 ## 1. Directly to Virtuoso via R2RML
-virtuoso-specific<br>
-involves "R2RML" language(triples)--W3C Standard<br>
-rely on ontology<br>
-> package:...
+1. virtuoso-specific<br>
+2. involves "R2RML" language(triples)--W3C Standard<br>
+> R2RML: RDB to RDF Mapping Language<br>
+> https://www.w3.org/TR/r2rml/<br>
+
+3. involves ontology<br>
+> reuses ontology<br>
+> yields ontology<br>
+4. needs package:...
 
 ## 2. Use an intended package called "RDFLib" with python
 It progressed (compared to Van's coding).
