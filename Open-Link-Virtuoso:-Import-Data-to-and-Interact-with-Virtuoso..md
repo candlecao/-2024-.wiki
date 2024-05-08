@@ -48,7 +48,8 @@ Named Graph IRI: http://localhost:8890/DAV/YueQiao_makes_triples<br>
 
 ## 3. With ChatGpt's reading .owl file then automatic yielding python codes
 3.0 example:<br>
-request text:
+request text:<br>
+Named Graph IRI: http://localhost:8890/DAV/Jun<br>
 
 --An issue on github: which is the best way?
 Some people recommend "2.".
