@@ -8,7 +8,7 @@ RDB(relational database)-> flattened CSV-> reconciliation from WikiData-> json-l
 0. example: https://github.com/candlecao/Virtuoso
 [reconciled_cantus_01102024_updated_simplified_samples.csv](https://github.com/candlecao/Virtuoso/blob/main/reconciled_cantus_01102024_updated_simplified_samples.csv)
 Database/Import<br>
-Create Table & Import Data
+Create Table & Import Data:<br>
 _The data is imported in table [CSV.DBA.reconciled_cantus_01102024_updated_simplified_samples_csv](http://localhost:8890/conductor/import_csv.vspx#)._
 Delete: Database/External Data Sources/**CSV**
 
