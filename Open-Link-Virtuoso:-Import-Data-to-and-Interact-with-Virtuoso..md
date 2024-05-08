@@ -13,7 +13,7 @@ RDB(relational database)-> flattened CSV-> reconciliation from WikiData-> json-l
 3. involves ontology<br>
 > reuses ontology<br>
 > yields ontology<br>
-4. needs package:...
+4. needs package:
 
 ## 2. Use an intended package called "RDFLib" with python
 It progressed (compared to Van's coding).
