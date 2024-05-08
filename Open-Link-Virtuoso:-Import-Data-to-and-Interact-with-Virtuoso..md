@@ -17,8 +17,9 @@ Linked Data/Views/
 > Generate via Wizard<br>
 > automatically yields an ID property<br>
 > Prepare to Execute->Execute<br>
-SPARQL Query:[http://localhost:8890/CSV#](http://localhost:8890/describe/?uri=http%3A%2F%2Flocalhost%3A8890%2FCSV%23)
-
+SPARQL Query:[http://localhost:8890/CSV#](http://localhost:8890/describe/?uri=http%3A%2F%2Flocalhost%3A8890%2FCSV%23)<br>
+select * where{
+?s ?p ?o}
 1. virtuoso-specific<br>
 2. involves "R2RML" language(triples)--W3C Standard<br>
 > R2RML: RDB to RDF Mapping Language<br>
