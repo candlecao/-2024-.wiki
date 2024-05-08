@@ -71,4 +71,6 @@ Indeed, linkedData can only rely on RDF rather than Ontology--RDFs or Owl.<br>
 
 Question:
 How to make an interface to input the base ontology so as to resolve the "URIs are not customized yet" question?
-Python & VSC training with the PPT 
+How to feed a lot of owl statements to big language model?
+Python & VSC training with the PPT
+Could you please send me the "solomn"(Ich)?
