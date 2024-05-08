@@ -38,14 +38,17 @@ Linked Data/Graphs
 rdflib 7.0.0:<br>
 [rdflib 7.0.0](https://rdflib.readthedocs.io/en/stable/)
 2.0 example:<br>
-Python file: csv2rdf_by_RDFLib.py
-It imports a class called Graph(from rdflib module) and with a ".add" method of that, composite a turtle(a serialized RDF) document.
+Python file: csv2rdf_by_RDFLib.py<br>
+It imports a class called Graph(from rdflib module) and with a ".add" method of that, composite a turtle(a serialized RDF) document.<br>
+Named Graph IRI: http://localhost:8890/DAV/YueQiao_makes_triples<br>
+2.1 other comments:
 --It progressed (compared to Van's coding).
-* other comments:
-> goes without .owl
-> as for genre, needs a conditional judgement
+> goes without .owl<br>
+> as for genre, needs a conditional judgement<br>
 
 ## 3. With ChatGpt's reading .owl file then automatic yielding python codes
+3.0 example:<br>
+request text:
 
 --An issue on github: which is the best way?
 Some people recommend "2.".
