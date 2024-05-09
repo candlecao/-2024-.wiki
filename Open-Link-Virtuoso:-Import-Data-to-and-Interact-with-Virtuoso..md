@@ -89,7 +89,7 @@ select distinct ?Concept where {[] a ?Concept} LIMIT 100<br>
 ## 2. Query different databases in virtuoso
 ### 2.0 Query among CantusDB and SimssaDB<br>
 Linked Data/Graphs/Graphs: urn:simssadb urn:cantusdb<br>
-Ask GPT: _As @prefix wdt: http://www.wikidata.org/prop/direct/ is known, I have two Graphs in open link virtuoso, named respectively “urn:simssadb”, “urn:cantusdb”. How can I look for all the triples with the Property wdt:P136 in both of the two Graphs. Please give the SPARQL codes._
+Ask GPT: _As @prefix wdt: http://www.wikidata.org/prop/direct/ is known, I have two Graphs in open link virtuoso, named respectively “urn:simssadb”, “urn:cantusdb”. How can I look for all the triples with the Property wdt:P136 in both of the two Graphs. Please give the SPARQL codes._<br>
 `PREFIX wdt: <http://www.wikidata.org/prop/direct/>`<br>
 `SELECT * `<br>
 `WHERE {`<br>
