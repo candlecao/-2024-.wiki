@@ -86,16 +86,17 @@ select distinct ?Concept where {[] a ?Concept} LIMIT 100<br>
 
 > 1.4 Terminal<br>
 
-# 2. Query different databases in virtuoso
+## 2. Query different databases in virtuoso
 ### 2.0 Query among CantusDB and Si...<br>
+Linked Data/Graphs/Graphs: urn:simssadb urn:cantusdb
 
-# 3. Export Data
-## 3.1 use CONSTRUCT of SPARQL
+## 3. Export Data
+### 3.1 use CONSTRUCT of SPARQL
 `CONSTRUCT {?s ?p ?o}`<br>
 `FROM <http://your-named-graph-uri>`<br>
 `WHERE {?s ?p ?o}`<br>
 ——had better run it in [SPARQL Endpoint](http://localhost:8890/sparql/) rather than the SPARQL interface.
-## 3.2 use virtuoso-specific language through ISQL
+### 3.2 use virtuoso-specific language through ISQL
 1. CREATE PROCEDURE dump_one_graph
 2. dump_one_graph ('<URI of the Named Graph>', './Yueqiao_dataset_exported_', 1000000000);
 --The second underscore is for dividing the file when it's too big.<br>
