@@ -92,13 +92,9 @@ select distinct ?Concept where {[] a ?Concept} LIMIT 100<br>
 
 # 3. Export Data
 ## 3.1 use CONSTRUCT
-`CONSTRUCT {`
-  `?s ?p ?o`
-`}`
+`CONSTRUCT {?s ?p ?o}`
 `FROM <http://your-named-graph-uri>`
-`WHERE {`
-  `?s ?p ?o`
-`}`
+`WHERE {?s ?p ?o}`
 
 # 3. Other Thinking and Future to Do
 ## 0. Sponge
