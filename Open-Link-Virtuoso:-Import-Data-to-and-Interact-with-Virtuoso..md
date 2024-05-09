@@ -1,7 +1,7 @@
-# 1. Import Data to Virtuoso
-1）Before:<br>
+# A. Import Data to Virtuoso
+## 1）Before:<br>
 RDB(relational database)-> flattened CSV-> reconciliation from WikiData-> **json-ld**-> Virtuoso<br>
-2）Now:<br>
+## 2）Now:<br>
 **bypass** "json-ld": from one flattened CSV to Virtuoso **directly!**<br>
 
 ## 1. Directly to Virtuoso via R2RML
@@ -71,7 +71,7 @@ Should we distinguish between objectProperty and DatatypeProperty?!
 --An issue on github: which is the best way?
 Some people recommend Method "2.".
 
-# 2. Interact with Virtuoso
+# B. Interact with Virtuoso
 Any attribute/field should be mapped to an URI to represent property before it can be retrieved with SPARQL.<br>
 Named Graph: A graph as apposed to a database in a RDB has a URI.
 Linked Data/Graphs/Graphs
