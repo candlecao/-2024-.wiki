@@ -75,21 +75,25 @@ Any attribute/field should be mapped to an URI to represent property before it c
 Named Graph: A graph as apposed to a database in a RDB has a URI.
 Linked Data/Graphs/Graphs
 ## 1. Query (with SPARQL)
-> Key Word
-> SPARQL Endpoint
-> Interface/ISQL
-> Terminal
+> Key Word<br>
+> SPARQL Endpoint<br>
+> Interface/ISQL<br>
+> Terminal<br>
 
 ## 2. Query different databases in virtuoso
 ### 2.0 Query among CantusDB and Si...
 
 # 3. Other Thinking and Future to Do
+## 0. Sponge
 ## 1. Need we use ontology on earth?
-Indeed, linkedData can only rely on RDF rather than Ontology--RDFs or Owl.<br>
-我和Ich达成的认识的一致：However, may we see it in another way--When a RDF data groups is created, the ontology exists objectively?
-> We are not working on creating an ontology, but the mapping between a CSV(or RDB) and RDF should just go through assertion for URIs for classes, instances, properties. 
-## 2. Sponge
-## 3. Why not: from schema to ontology?
+1.1 Indeed, linkedData can only rely on RDF rather than Ontology--RDFs or Owl.<br>
+1.2 我和Ich达成的认识的一致：However, may we see it in another way--When RDF data groups are created, the ontology takes form objectively?
+> We are not working on creating an ontology, but the mapping between a CSV(or RDB) and RDF should just go through assertion for URIs for classes, instances, properties. <br>
+1.3 Does Wikidata have an ontology on earth?
+...
+## 2. An ontology could be a very complex network.
+> see WikiPedia
+## 3. ...
 
 ***
 
