@@ -2,7 +2,7 @@
 1）Before:<br>
 RDB(relational database)-> flattened CSV-> reconciliation from WikiData-> json-ld-> Virtuoso<br>
 2）Now:<br>
-**bypass** "json-ld", from one flattened CSV to Virtuoso directly!<br>
+**bypass** "json-ld": from one flattened CSV to Virtuoso directly!<br>
 
 ## 1. Directly to Virtuoso via R2RML
 0. example: https://github.com/candlecao/Virtuoso
@@ -50,18 +50,18 @@ Named Graph IRI: http://localhost:8890/DAV/YueQiao_makes_triples<br>
 3.0 example:<br>
 request text:<br>
 askGPT_aboutConversion_csvToRdf.txt<br>
-> wdt:P136 rdf:type owl:ObjectProperty ;<br>
->          rdfs:domain cantusDB:chant ;<br>
->          rdfs:label "genre_ObjectProperty" .<br>
-> cantusDB:sources rdf:type owl:ObjectProperty ;<br>
->                  rdfs:domain cantusDB:chant ;<br>
->                  rdfs:label "src_link" .<br>
-> schema:genre rdf:type owl:DatatypeProperty ;<br>
->              rdfs:domain cantusDB:chant ;<br>
->              rdfs:label "genre_DatatypeProperty" .<br>
-> wdt:P1922 rdf:type owl:DatatypeProperty ;<br>
->           rdfs:domain cantusDB:chant ;<br>
->           rdfs:label "incipit" .<br>
+`wdt:P136 rdf:type owl:ObjectProperty ;<br>`
+         `rdfs:domain cantusDB:chant ;<br>`
+         `rdfs:label "genre_ObjectProperty" .<br>`
+`cantusDB:sources rdf:type owl:ObjectProperty ;<br>`
+                 `rdfs:domain cantusDB:chant ;<br>`
+                 `rdfs:label "src_link" .<br>`
+`schema:genre rdf:type owl:DatatypeProperty ;<br>`
+             `rdfs:domain cantusDB:chant ;<br>`
+             `rdfs:label "genre_DatatypeProperty" .<br>`
+`wdt:P1922 rdf:type owl:DatatypeProperty ;<br>`
+          `rdfs:domain cantusDB:chant ;<br>`
+          `rdfs:label "incipit" .<br>`
 ...
 
 Named Graph IRI: http://localhost:8890/DAV/Jun<br>
@@ -82,12 +82,23 @@ Linked Data/Graphs/Graphs
 > 1.2 SPARQL Endpoint<br>
 [SPARQL Endpoint](http://localhost:8890/sparql/)<br>
 select distinct ?Concept where {[] a ?Concept} LIMIT 100<br>
+
 > 1.3 Interface/ISQL<br>
 
 > 1.4 Terminal<br>
 
-## 2. Query different databases in virtuoso
-### 2.0 Query among CantusDB and Si...
+# 2. Query different databases in virtuoso
+### 2.0 Query among CantusDB and Si...<br>
+
+# 3. Export Data
+## 3.1 use CONSTRUCT
+`CONSTRUCT {`
+  `?s ?p ?o`
+`}`
+`FROM <http://your-named-graph-uri>`
+`WHERE {`
+  `?s ?p ?o`
+`}`
 
 # 3. Other Thinking and Future to Do
 ## 0. Sponge
