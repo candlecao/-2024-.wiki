@@ -6,7 +6,7 @@ RDB(relational database)-> flattened CSV-> reconciliation from WikiData-> **json
 
 ## 1. Directly to Virtuoso via R2RML
 needs package: https://github.com/candlecao/Virtuoso<br>
-1.0 example: https://github.com/candlecao/Virtuoso
+### 1.0 example: https://github.com/candlecao/Virtuoso
 [reconciled_cantus_01102024_updated_simplified_samples.csv](https://github.com/candlecao/Virtuoso/blob/main/reconciled_cantus_01102024_updated_simplified_samples.csv)
 * Database/Import<br>
 Create Table & Import Data:<br>
@@ -22,8 +22,7 @@ SPARQL Query:[http://localhost:8890/CSV#](http://localhost:8890/describe/?uri=ht
 `select * where{?s ?p ?o}`
 * to see where the Graph is stored:
 Linked Data/Graphs
-
-1.1 comments:<br>
+### 1.1 comments:<br>
 >(1) virtuoso-specific<br>
 >(2) involves "R2RML" language(triples)--W3C Standard<br>
 >(3) R2RML: RDB to RDF Mapping Language<br>
@@ -33,7 +32,8 @@ Linked Data/Graphs
 >> reuses ontology<br>
 >> yields ontology<br>
 
-1.2. unaccomplished and substitute: URIs are not customized yet; undistinguished properties: Some URIs are taken wrongly as strings rather than another "object". 
+### 1.2. unaccomplished and substitute: <br>
+URIs are not customized yet; undistinguished properties: Some URIs are taken wrongly as strings rather than another "object". 
 
 ## 2. Use an intended package called "RDFLib" with python
 rdflib 7.0.0:<br>
