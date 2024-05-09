@@ -75,7 +75,9 @@ Any attribute/field should be mapped to an URI to represent property before it c
 Named Graph: A graph as apposed to a database in a RDB has a URI.
 Linked Data/Graphs/Graphs
 ## 1. Query (with SPARQL)
-> Key Word<br>
+> faceted search (with Key Word)<br>
+eg: search "genre"
+
 > SPARQL Endpoint<br>
 > Interface/ISQL<br>
 > Terminal<br>
@@ -90,7 +92,7 @@ Linked Data/Graphs/Graphs
 1.2 我和Ich达成的认识的一致：However, may we see it in another way--When RDF data groups are created, the ontology takes form objectively?
 > We are not working on creating an ontology, but the mapping between a CSV(or RDB) and RDF should just go through assertion for URIs for classes, instances, properties. <br>
 1.3 Does Wikidata have an ontology on earth?
-...
+eg:genre->Data type: Item vs. incipit->Data type: Monolingual text
 ## 2. An ontology could be a very complex network.
 > see WikiPedia
 ## 3. ...
