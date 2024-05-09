@@ -87,9 +87,24 @@ select distinct ?Concept where {[] a ?Concept} LIMIT 100<br>
 > 1.4 Terminal<br>
 
 ## 2. Query different databases in virtuoso
-### 2.0 Query among CantusDB and Si...<br>
-Linked Data/Graphs/Graphs: urn:simssadb urn:cantusdb
-
+### 2.0 Query among CantusDB and SimssaDB<br>
+Linked Data/Graphs/Graphs: urn:simssadb urn:cantusdb<br>
+Ask GPT: _As @prefix wdt: http://www.wikidata.org/prop/direct/ is known, I have two Graphs in open link virtuoso, named respectively “urn:simssadb”, “urn:cantusdb”. How can I look for all the triples with the Property wdt:P136 in both of the two Graphs. Please give the SPARQL codes._
+`PREFIX wdt: <http://www.wikidata.org/prop/direct/>`<br>
+`SELECT * `<br>
+`WHERE {`<br>
+`  {`<br>
+`    GRAPH <urn:simssadb> {`<br>
+`      ?s wdt:P136 ?o .`<br>
+`    }`<br>
+`  }`<br>
+`  UNION`<br>
+`  {`<br>
+`    GRAPH <urn:cantusdb> {`<br>
+`      ?s wdt:P136 ?o .`<br>
+`    }`<br>
+`  }`<br>
+`}`<br>
 ## 3. Export Data
 ### 3.1 use CONSTRUCT of SPARQL
 `CONSTRUCT {?s ?p ?o}`<br>
