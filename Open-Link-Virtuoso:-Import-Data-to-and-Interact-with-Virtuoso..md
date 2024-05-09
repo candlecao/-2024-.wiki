@@ -39,11 +39,11 @@ URIs are not customized yet; undistinguished properties: Some URIs are taken wro
 >> `SPARQL SELECT * FROM <http://example.com/> WHERE {?s ?p ?o .};` 
 ## 2. Use an intended package called "RDFLib" with python
 [rdflib 7.0.0](https://rdflib.readthedocs.io/en/stable/)<br>
-2.0 example:<br>
+### 2.0 example:<br>
 Python file: csv2rdf_by_RDFLib.py<br>
 It imports a class called Graph(from rdflib module) and with a ".add" method of that, composite a turtle(a serialized RDF) document.<br>
 Named Graph IRI: http://localhost:8890/DAV/YueQiao_makes_triples<br>
-2.1 other comments:
+### 2.1 other comments:<br>
 --It progressed (compared to Van's coding).
 > goes without .owl<br>
 > as for genre, needs a conditional judgement<br>
