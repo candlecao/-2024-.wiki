@@ -34,7 +34,9 @@ Linked Data/Graphs
 
 ### 1.2. unaccomplished and substitute: <br>
 URIs are not customized yet; undistinguished properties: Some URIs are taken wrongly as strings rather than another "object". 
-
+* substitue:<br>
+> From terminal, use R2RML: Please see "cantus_simplified_samples.sql". It proposes to use SQL. At present, we can only query via terminal or ISQL interface.
+>> `SPARQL SELECT * FROM <http://example.com/> WHERE {?s ?p ?o .};` 
 ## 2. Use an intended package called "RDFLib" with python
 rdflib 7.0.0:<br>
 [rdflib 7.0.0](https://rdflib.readthedocs.io/en/stable/)
