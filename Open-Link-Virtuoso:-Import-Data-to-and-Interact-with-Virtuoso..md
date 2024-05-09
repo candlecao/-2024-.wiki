@@ -38,8 +38,7 @@ URIs are not customized yet; undistinguished properties: Some URIs are taken wro
 > From terminal into SQL, use R2RML: Please see "cantus_simplified_samples**.sql**". At present, we can only query via terminal or ISQL interface.
 >> `SPARQL SELECT * FROM <http://example.com/> WHERE {?s ?p ?o .};` 
 ## 2. Use an intended package called "RDFLib" with python
-rdflib 7.0.0:<br>
-[rdflib 7.0.0](https://rdflib.readthedocs.io/en/stable/)
+[rdflib 7.0.0](https://rdflib.readthedocs.io/en/stable/)<br>
 2.0 example:<br>
 Python file: csv2rdf_by_RDFLib.py<br>
 It imports a class called Graph(from rdflib module) and with a ".add" method of that, composite a turtle(a serialized RDF) document.<br>
