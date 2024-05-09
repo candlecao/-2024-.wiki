@@ -76,10 +76,12 @@ Named Graph: A graph as apposed to a database in a RDB has a URI.
 Linked Data/Graphs/Graphs
 ## 1. Query (with SPARQL)
 > faceted search (with Key Word)<br>
-eg: search "genre"
-
+> eg: search "genre"<br>
+>> Text Search: It searches genre in all uploaded ontologies<br>
 > SPARQL Endpoint<br>
+[SPARQL Endpoint](http://localhost:8890/sparql/)
 > Interface/ISQL<br>
+
 > Terminal<br>
 
 ## 2. Query different databases in virtuoso
