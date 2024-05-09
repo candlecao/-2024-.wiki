@@ -90,10 +90,12 @@ select distinct ?Concept where {[] a ?Concept} LIMIT 100<br>
 ### 2.0 Query among CantusDB and Si...<br>
 
 # 3. Export Data
-## 3.1 use CONSTRUCT
+## 3.1 use CONSTRUCT of SPARQL
 `CONSTRUCT {?s ?p ?o}`<br>
 `FROM <http://your-named-graph-uri>`<br>
 `WHERE {?s ?p ?o}`<br>
+——had better run it in [SPARQL Endpoint](http://localhost:8890/sparql/) rather than the SPARQL interface.
+## 3.2 use virtuoso specific language through ISQL
 
 # 3. Other Thinking and Future to Do
 ## 0. Sponge
