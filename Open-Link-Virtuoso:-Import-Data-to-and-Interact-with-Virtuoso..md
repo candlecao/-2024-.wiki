@@ -18,8 +18,7 @@ Linked Data/Views/
 > automatically yields an ID property<br>
 > Prepare to Execute->Execute<br>
 SPARQL Query:[http://localhost:8890/CSV#](http://localhost:8890/describe/?uri=http%3A%2F%2Flocalhost%3A8890%2FCSV%23)<br>
-select * where{
-?s ?p ?o}
+`select * where{?s ?p ?o}`
 * to see where the Graph is stored:
 Linked Data/Graphs
 
