@@ -49,34 +49,34 @@ Named Graph IRI: http://localhost:8890/DAV/YueQiao_makes_triples<br>
 ## 3. With ChatGpt's reading .owl file then automatic yielding python codes
 3.0 example:<br>
 request text:<br>
-> askGPT_aboutConversion_csvToRdf.txt
-> @prefix : <http://www.semanticweb.org/LinkedMusic/ontologies//> .
-> @prefix owl: <http://www.w3.org/2002/07/owl#> .
-> @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-> @prefix wdt: <http://www.wikidata.org/prop/direct/> .
-> @prefix xml: <http://www.w3.org/XML/1998/namespace> .
-> @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-> @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-> @prefix schema: <http://schema.org/> .
-> @prefix cantusDB: <https://cantusdatabase.org/> .
-> @base <http://www.semanticweb.org/LinkedMusic/ontologies//> .
-> <http://www.semanticweb.org/LinkedMusic/ontologies/> rdf:type owl:Ontology .
-> wdt:P136 rdf:type owl:ObjectProperty ;
->          rdfs:domain cantusDB:chant ;
->          rdfs:label "genre_ObjectProperty" .
-> cantusDB:sources rdf:type owl:ObjectProperty ;
->                  rdfs:domain cantusDB:chant ;
->                  rdfs:label "src_link" .
-> schema:genre rdf:type owl:DatatypeProperty ;
->              rdfs:domain cantusDB:chant ;
->              rdfs:label "genre_DatatypeProperty" .
-> wdt:P1922 rdf:type owl:DatatypeProperty ;
->           rdfs:domain cantusDB:chant ;
->           rdfs:label "incipit" .
-> cantusDB:chant rdf:type owl:Class ;
->                rdfs:label "Chant" .
-> cantusDB:source rdf:type owl:Class ;
->                 rdfs:label "Source" .
+> askGPT_aboutConversion_csvToRdf.txt<br>
+> @prefix : <http://www.semanticweb.org/LinkedMusic/ontologies//> .<br>
+> @prefix owl: <http://www.w3.org/2002/07/owl#> .<br>
+> @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .<br>
+> @prefix wdt: <http://www.wikidata.org/prop/direct/> .<br>
+> @prefix xml: <http://www.w3.org/XML/1998/namespace> .<br>
+> @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .<br>
+> @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .<br>
+> @prefix schema: <http://schema.org/> .<br>
+> @prefix cantusDB: <https://cantusdatabase.org/> .<br>
+> @base <http://www.semanticweb.org/LinkedMusic/ontologies//> .<br>
+> <http://www.semanticweb.org/LinkedMusic/ontologies/> rdf:type owl:Ontology .<br>
+> wdt:P136 rdf:type owl:ObjectProperty ;<br>
+>          rdfs:domain cantusDB:chant ;<br>
+>          rdfs:label "genre_ObjectProperty" .<br>
+> cantusDB:sources rdf:type owl:ObjectProperty ;<br>
+>                  rdfs:domain cantusDB:chant ;<br>
+>                  rdfs:label "src_link" .<br>
+> schema:genre rdf:type owl:DatatypeProperty ;<br>
+>              rdfs:domain cantusDB:chant ;<br>
+>              rdfs:label "genre_DatatypeProperty" .<br>
+> wdt:P1922 rdf:type owl:DatatypeProperty ;<br>
+>           rdfs:domain cantusDB:chant ;<br>
+>           rdfs:label "incipit" .<br>
+> cantusDB:chant rdf:type owl:Class ;<br>
+>                rdfs:label "Chant" .<br>
+> cantusDB:source rdf:type owl:Class ;<br>
+>                 rdfs:label "Source" .<br>
 Named Graph IRI: http://localhost:8890/DAV/Jun<br>
 3.1 attention:<br>
 
