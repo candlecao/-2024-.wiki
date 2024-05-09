@@ -71,8 +71,9 @@ Should we distinguish between objectProperty and DatatypeProperty?!
 Some people recommend Method "2.".
 
 # 2. Interact with Virtuoso
-Any attribute should be mapped to an URI before it can be retrieved with SPARQL.
-Named Graph
+Any attribute/field should be mapped to an URI to represent property before it can be retrieved with SPARQL.<br>
+Named Graph: A graph as apposed to a database in a RDB has a URI.
+Linked Data/Graphs/Graphs
 ## 1. Query (with SPARQL)
 > Key Word
 > SPARQL Endpoint
@@ -80,6 +81,7 @@ Named Graph
 > Terminal
 
 ## 2. Query different databases in virtuoso
+### 2.0 Query among CantusDB and Si...
 
 # 3. Other Thinking and Future to Do
 ## 1. Need we use ontology on earth?
