@@ -50,18 +50,18 @@ Named Graph IRI: http://localhost:8890/DAV/YueQiao_makes_triples<br>
 3.0 example:<br>
 request text:<br>
 askGPT_aboutConversion_csvToRdf.txt<br>
-> `wdt:P136 rdf:type owl:ObjectProperty ;<br>`
-> `         rdfs:domain cantusDB:chant ;<br>`
-> `         rdfs:label "genre_ObjectProperty" .<br>`
-> `cantusDB:sources rdf:type owl:ObjectProperty ;<br>`
-> `                 rdfs:domain cantusDB:chant ;<br>`
-> `                 rdfs:label "src_link" .<br>`
-> `schema:genre rdf:type owl:DatatypeProperty ;<br>`
-> `             rdfs:domain cantusDB:chant ;<br>`
-> `             rdfs:label "genre_DatatypeProperty" .<br>`
-> `wdt:P1922 rdf:type owl:DatatypeProperty ;<br>`
-> `          rdfs:domain cantusDB:chant ;<br>`
-> `          rdfs:label "incipit" .<br>`
+> `wdt:P136 rdf:type owl:ObjectProperty ;`<br>
+> `         rdfs:domain cantusDB:chant ;`<br>
+> `         rdfs:label "genre_ObjectProperty" .`<br>
+> `cantusDB:sources rdf:type owl:ObjectProperty ;`<br>
+> `                 rdfs:domain cantusDB:chant ;`<br>
+> `                 rdfs:label "src_link" .`<br>
+> `schema:genre rdf:type owl:DatatypeProperty ;`<br>
+> `             rdfs:domain cantusDB:chant ;`<br>
+> `             rdfs:label "genre_DatatypeProperty" .`<br>
+> `wdt:P1922 rdf:type owl:DatatypeProperty ;`<br>
+> `          rdfs:domain cantusDB:chant ;`<br>
+> `          rdfs:label "incipit" .`<br>
 ...
 
 Named Graph IRI: http://localhost:8890/DAV/Jun<br>
