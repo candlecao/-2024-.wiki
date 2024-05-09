@@ -49,18 +49,7 @@ Named Graph IRI: http://localhost:8890/DAV/YueQiao_makes_triples<br>
 ## 3. With ChatGpt's reading .owl file then automatic yielding python codes
 3.0 example:<br>
 request text:<br>
-> askGPT_aboutConversion_csvToRdf.txt<br>
-> @prefix : <http://www.semanticweb.org/LinkedMusic/ontologies//> .<br>
-> @prefix owl: <http://www.w3.org/2002/07/owl#> .<br>
-> @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .<br>
-> @prefix wdt: <http://www.wikidata.org/prop/direct/> .<br>
-> @prefix xml: <http://www.w3.org/XML/1998/namespace> .<br>
-> @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .<br>
-> @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .<br>
-> @prefix schema: <http://schema.org/> .<br>
-> @prefix cantusDB: <https://cantusdatabase.org/> .<br>
-> @base <http://www.semanticweb.org/LinkedMusic/ontologies//> .<br>
-> <http://www.semanticweb.org/LinkedMusic/ontologies/> rdf:type owl:Ontology .<br>
+askGPT_aboutConversion_csvToRdf.txt<br>
 > wdt:P136 rdf:type owl:ObjectProperty ;<br>
 >          rdfs:domain cantusDB:chant ;<br>
 >          rdfs:label "genre_ObjectProperty" .<br>
@@ -73,13 +62,10 @@ request text:<br>
 > wdt:P1922 rdf:type owl:DatatypeProperty ;<br>
 >           rdfs:domain cantusDB:chant ;<br>
 >           rdfs:label "incipit" .<br>
-> cantusDB:chant rdf:type owl:Class ;<br>
->                rdfs:label "Chant" .<br>
-> cantusDB:source rdf:type owl:Class ;<br>
->                 rdfs:label "Source" .<br>
+...
 Named Graph IRI: http://localhost:8890/DAV/Jun<br>
 3.1 attention:<br>
-
+Should we distinguish between objectProperty and DatatypeProperty?!
 --An issue on github: which is the best way?
 Some people recommend "2.".
 
