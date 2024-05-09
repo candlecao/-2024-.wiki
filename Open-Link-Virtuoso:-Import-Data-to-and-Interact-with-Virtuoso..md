@@ -63,6 +63,7 @@ askGPT_aboutConversion_csvToRdf.txt<br>
 >           rdfs:domain cantusDB:chant ;<br>
 >           rdfs:label "incipit" .<br>
 ...
+
 Named Graph IRI: http://localhost:8890/DAV/Jun<br>
 3.1 attention:<br>
 Should we distinguish between objectProperty and DatatypeProperty?!
