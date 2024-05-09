@@ -78,6 +78,7 @@ Linked Data/Graphs/Graphs
 > 1.1 faceted search (with Key Word)<br>
 > eg: search "genre"<br>
 >> Text Search: It searches genre in all uploaded ontologies<br>
+
 > 1.2 SPARQL Endpoint<br>
 [SPARQL Endpoint](http://localhost:8890/sparql/)<br>
 select distinct ?Concept where {[] a ?Concept} LIMIT 100<br>
