@@ -95,10 +95,11 @@ select distinct ?Concept where {[] a ?Concept} LIMIT 100<br>
 `FROM <http://your-named-graph-uri>`<br>
 `WHERE {?s ?p ?o}`<br>
 ——had better run it in [SPARQL Endpoint](http://localhost:8890/sparql/) rather than the SPARQL interface.
-## 3.2 use virtuoso specific language through ISQL
-1. 
+## 3.2 use virtuoso-specific language through ISQL
+1. CREATE PROCEDURE dump_one_graph
 2. dump_one_graph ('<URI of the Named Graph>', './Yueqiao_dataset_exported_', 1000000000);
---The second underscore is for dividing the file when it's too big.
+--The second underscore is for dividing the file when it's too big.<br>
+Then it exports as ".ttl.graph" and ".ttl.gz".
 # 3. Other Thinking and Future to Do
 ## 0. Sponge
 ## 1. Need we use ontology on earth?
