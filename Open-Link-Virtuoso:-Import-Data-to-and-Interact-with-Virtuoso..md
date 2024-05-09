@@ -104,7 +104,9 @@ eg:genre->Data type: Item vs. incipit->Data type: Monolingual text
 ***
 
 Question:
-How to make an interface to input the base ontology so as to resolve the "URIs are not customized yet" question?
-How to feed a lot of owl statements to big language model?
-Python & VSC training with the PPT
-Could you please send me the "solomn"(Ich)?
+0. Get familiar with MusicBrainz and look into that how the datas are obtained.<br>
+1. How to make an interface to input the base ontology so as to resolve the "URIs are not customized yet" question?<br>
+We can upload foaf successfully.<br>
+2. How to feed a lot of owl statements to big language model?<br>
+3. Python & VSC training with the PPT<br>
+4. Could you please send me the "solomn"(Ich)?<br>
