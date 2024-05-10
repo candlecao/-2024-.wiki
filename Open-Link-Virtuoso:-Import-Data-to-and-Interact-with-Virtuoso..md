@@ -125,6 +125,8 @@ _As @prefix wdt: http://www.wikidata.org/prop/direct/ is known, I have two Graph
 ——had better run it in [SPARQL Endpoint](http://localhost:8890/sparql/) rather than the SPARQL interface.
 ### 3.2 use virtuoso-specific language through ISQL
 1. CREATE PROCEDURE dump_one_graph
+> dump_one_graph(将virtuoso中的Named Graph以ttl的格式导出来).txt<br>
+
 2. dump_one_graph ('<URI of the Named Graph>', './Yueqiao_dataset_exported_', 1000000000);
 --The second underscore is for dividing the file when it's too big.<br>
 Then it exports as ".ttl.graph" and ".ttl.gz".
