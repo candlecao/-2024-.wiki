@@ -82,18 +82,18 @@ Some people don't recommend Method "1.".
 * Named Graph: A graph as apposed to a RDB has a URI.<br>
 > Linked Data/Graphs/Graphs
 ## 1. Query (with SPARQL)
-> 1.0 faceted search (with Key Word)<br>
+### 1.0 faceted search (with Key Word)<br>
 > eg: search "genre"<br>
 >> Text Search: It searches genre in all uploaded ontologies<br>
 
-> 1.1 SPARQL Interface<br>
+### 1.1 SPARQL Interface<br>
 Linked Data/SPARQL
-> 1.2 [SPARQL Endpoint](http://localhost:8890/sparql/)<br>
+### 1.2 [SPARQL Endpoint](http://localhost:8890/sparql/)<br>
 `select distinct ?Concept where {[] a ?Concept} LIMIT 100`<br>
 
-> 1.3 ISQL<br>
+### 1.3 ISQL<br>
 >> `SPARQL SELECT * FROM <http://example.com/> WHERE {?s ?p ?o .};`
-> 1.4 Terminal<br>
+### 1.4 Terminal<br>
 ...
 ## 2. Query different databases in virtuoso
 ### 2.0 Query among CantusDB and SimssaDB and ...<br>
