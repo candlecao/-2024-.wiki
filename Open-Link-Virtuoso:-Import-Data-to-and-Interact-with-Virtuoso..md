@@ -91,7 +91,7 @@ Linked Data/SPARQL
 ### 1.2 [SPARQL Endpoint](http://localhost:8890/sparql/)<br>
 `select distinct ?Concept where {[] a ?Concept} LIMIT 100`<br>
 --to check how many classes in a knowledge base. eg: http://localhost:8890/DAV/YueQiao_makes_triples
-> --to explore the latent ontology in a knowledge base
+> --to explore the latent ontology layout in a knowledge base
 ### 1.3 ISQL<br>
 >> `SPARQL SELECT * FROM <http://example.com/> WHERE {?s ?p ?o .};`
 ### 1.4 Terminal<br>
