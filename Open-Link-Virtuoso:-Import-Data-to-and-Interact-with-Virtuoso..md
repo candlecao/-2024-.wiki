@@ -83,8 +83,8 @@ Some people don't recommend Method "1.".
 > Linked Data/Graphs/Graphs
 ## 1. Query (with SPARQL)
 ### 1.0 faceted search (with Key Word)<br>
+http://localhost:8890/fct/<br>
 > eg: search "genre"<br>
->> Text Search: It searches genre in all uploaded ontologies<br>
 
 ### 1.1 SPARQL Interface<br>
 Linked Data/SPARQL
