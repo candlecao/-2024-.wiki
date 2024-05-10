@@ -26,10 +26,10 @@ Linked Data/Graphs
 ### 1.1 comments:<br>
 >(1) virtuoso-specific<br>
 >(2) involves "R2RML" language(triples)--W3C Standard<br>
->(3) R2RML: RDB to RDF Mapping Language<br>
+>> RDB to RDF Mapping Language<br>
 >> https://www.w3.org/TR/r2rml/<br>
 
->(4) involves ontology<br>
+>(3) involves ontology<br>
 >> reuses ontology<br>
 >> yields ontology<br>
 
