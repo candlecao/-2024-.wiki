@@ -131,7 +131,7 @@ Then it exports as ".ttl.graph" and ".ttl.gz".
 1.3 Does Wikidata have an ontology on earth?
 eg:genre->Data type: Item vs. incipit->Data type: Monolingual text
 ## 2. An ontology could be a very complex network.
-> see [DBpedia](http://www.usources.cn/ont?qt=title&q=dbpedia)
+> see [DBpedia](http://www.usources.cn/webvowl/#iri=http://www.usources.cn/ont/ontology/visont?g=http://ont.library.sh.cn/graph/dbpedia-owl)
 ## 3. ...
 
 ***
