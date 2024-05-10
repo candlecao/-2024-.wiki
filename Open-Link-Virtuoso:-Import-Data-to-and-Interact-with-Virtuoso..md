@@ -75,6 +75,8 @@ Named Graph IRI: http://localhost:8890/DAV/Jun<br>
 Should we distinguish between objectProperty and DatatypeProperty?!
 --An issue on github: which is the best way?<br>
 Some people don't recommend Method "1.".
+* All roads lead to Rome.
+***
 
 # B. Interact with Virtuoso
 * Any attribute/field should be mapped to an URI to represent property before it can be retrieved with SPARQL.<br>
