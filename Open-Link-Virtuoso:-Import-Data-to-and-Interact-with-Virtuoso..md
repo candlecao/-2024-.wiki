@@ -49,7 +49,7 @@ Named Graph IRI: http://localhost:8890/DAV/YueQiao_makes_triples<br>
 > as for genre, needs a conditional judgement<br>
 
 ## 3. With ChatGpt's reading .owl file then automatic yielding python codes
-3.0 example:<br>
+### 3.0 example:<br>
 request text:<br>
 askGPT_aboutConversion_csvToRdf.txt<br>
 > `wdt:P136 rdf:type owl:ObjectProperty ;`<br>
@@ -67,10 +67,10 @@ askGPT_aboutConversion_csvToRdf.txt<br>
 ...
 
 Named Graph IRI: http://localhost:8890/DAV/Jun<br>
-3.1 attention:<br>
+### 3.1 attention:<br>
 Should we distinguish between objectProperty and DatatypeProperty?!
 --An issue on github: which is the best way?
-Some people recommend Method "2.".
+Some people don't recommend Method "1.".
 
 # B. Interact with Virtuoso
 Any attribute/field should be mapped to an URI to represent property before it can be retrieved with SPARQL.<br>
