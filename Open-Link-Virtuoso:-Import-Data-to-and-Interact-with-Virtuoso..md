@@ -31,7 +31,7 @@ Linked Data/Graphs
 
 >(3) involves ontology<br>
 >> reuses ontology<br>
->> yields ontology<br>
+>> yields ontology:[http://localhost:8890/schemas/CSV#](http://localhost:8890/schemas/CSV#)<br>
 
 ### 1.2. unaccomplished and substitute: <br>
 URIs are not customized yet; undistinguished properties: Some URIs are taken wrongly as strings rather than another "object". 
