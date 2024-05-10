@@ -134,7 +134,7 @@ Then it exports as ".ttl.graph" and ".ttl.gz".
 ## 0. Sponge
 ## 1. Need we use ontology on earth?
 1.1 Indeed, linkedData can only rely on RDF rather than Ontology--RDFs or Owl.<br>
-1.2 我和Ich达成的认识的一致：However, may we see it in another way--When RDF data groups are created, the ontology takes form objectively?
+1.2 Reaching a Consensus：may we see it in another way--When RDF data groups are created, the ontology takes form objectively?
 > We are not working on creating an ontology, but the mapping between a CSV(or RDB) and RDF should just go through assertion for URIs for classes, instances, properties. <br>
 1.3 Does Wikidata have an ontology on earth?
 eg:genre->Data type: Item vs. incipit->Data type: Monolingual text
