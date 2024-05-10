@@ -45,6 +45,7 @@ Python file: csv2rdf_by_RDFLib.py<br>
 It imports a class called Graph(from rdflib module) and with a ".add" method of that, **composite a turtle(a serialized RDF) document**:<br>
 > test.ttl<br>
 
+Then upload from Linked Data/Quad Store Upload<br>
 Named Graph IRI: http://localhost:8890/DAV/YueQiao_makes_triples<br>
 ### 2.1 other comments:<br>
 --It progressed (compared to Van's coding).
@@ -68,7 +69,7 @@ askGPT_aboutConversion_csvToRdf.txt<br>
 > `          rdfs:domain cantusDB:chant ;`<br>
 > `          rdfs:label "incipit" .`<br>
 ...
-
+it fed back "testGpt.ttl"<br>
 Named Graph IRI: http://localhost:8890/DAV/Jun<br>
 ### 3.1 attention:<br>
 Should we distinguish between objectProperty and DatatypeProperty?!
