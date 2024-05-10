@@ -121,7 +121,7 @@ _As @prefix wdt: http://www.wikidata.org/prop/direct/ is known, I have two Graph
 `  }`<br>
 `}`<br>
 ## 3. Export Data
-### 3.1 use CONSTRUCT of SPARQL
+### 3.1 use CONSTRUCT of SPARQL(a disguised method)
 `CONSTRUCT {?s ?p ?o}`<br>
 `FROM <http://localhost:8890/DAV/YueQiao_makes_triples>`<br>
 `WHERE {?s ?p ?o}`<br>
