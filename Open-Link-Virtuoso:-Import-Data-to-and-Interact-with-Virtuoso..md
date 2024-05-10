@@ -146,8 +146,10 @@ eg:genre->Data type: Item vs. incipit->Data type: Monolingual text
 > see [DBpedia](http://www.usources.cn/webvowl/#iri=http://www.usources.cn/ont/ontology/visont?g=http://ont.library.sh.cn/graph/dbpedia-owl)
 ## 4.3. ...
 
-Thank you for your time, and appreciate support from Ichiro, Yueqiao, and everybody!
+Thanks for criticism.
 ***
+
+
 
 Question:
 0. Get familiar with MusicBrainz and look into that how the datas are obtained.<br>
