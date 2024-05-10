@@ -1,4 +1,4 @@
-# A. Import Data to Virtuoso(3 ways)
+# A. Import Data to Virtuoso(3 roads)
 ## 1）Before:<br>
 RDB(relational database)-> flattened CSV-> reconciliation from WikiData-> **json-ld**-> Virtuoso<br>
 ## 2）Now:<br>
