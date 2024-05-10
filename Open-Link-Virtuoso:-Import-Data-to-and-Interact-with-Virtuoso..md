@@ -72,7 +72,7 @@ askGPT_aboutConversion_csvToRdf.txt<br>
 it fed back "testGpt.ttl"<br>
 Named Graph IRI: http://localhost:8890/DAV/Jun<br>
 ### 3.1 attention:<br>
-Should we distinguish between objectProperty and DatatypeProperty?!
+Should we distinguish between objectProperty and DatatypeProperty?!<br>
 --An issue on github: which is the best way?<br>
 Some people don't recommend Method "1.".
 * All roads lead to Rome.
