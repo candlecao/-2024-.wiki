@@ -120,7 +120,7 @@ _As @prefix wdt: http://www.wikidata.org/prop/direct/ is known, I have two Graph
 ## 3. Export Data
 ### 3.1 use CONSTRUCT of SPARQL
 `CONSTRUCT {?s ?p ?o}`<br>
-`FROM <http://your-named-graph-uri>`<br>
+`FROM <http://localhost:8890/DAV/YueQiao_makes_triples>`<br>
 `WHERE {?s ?p ?o}`<br>
 ——had better run it in [SPARQL Endpoint](http://localhost:8890/sparql/) rather than the SPARQL interface.
 ### 3.2 use virtuoso-specific language through ISQL
