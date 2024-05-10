@@ -135,7 +135,7 @@ _As @prefix wdt: http://www.wikidata.org/prop/direct/ is known, I have two Graph
 Then it exports as ".ttl.graph" and ".ttl.gz".
 # 4. Other Thinking and Future to Do
 ## 4.0. Sponge
-## 4.1. Need we use ontology on earth?
+## 4.1. Do we need to use ontology on earth?
 ### 4.1.1 Indeed, linkedData can only rely on RDF rather than Ontology--RDFs or Owl.<br>
 ### 4.1.2 --Reaching a Consensus：yet may we see it in another way--When RDF data groups are created, the ontology takes form objectively?
 > We are not working on creating an ontology, but the mapping between a CSV(or RDB) and RDF should just go through assertion for URIs for classes, instances, properties. <br>
