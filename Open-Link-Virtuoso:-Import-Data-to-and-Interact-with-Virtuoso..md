@@ -79,6 +79,7 @@ Some people don't recommend Method "1.".
 ***
 
 # B. Interact with Virtuoso
+* a brief impression from Virtuoso: RDB vs. LinkedData
 * Any attribute/field should be mapped to an URI to represent property before it can be retrieved with SPARQL.<br>
 --To conclude from A. we map with the help either from R2RML or from RDFLib or from .owl...
 * Named Graph: A graph as apposed to a RDB has a URI.<br>
