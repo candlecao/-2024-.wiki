@@ -81,14 +81,13 @@ Linked Data/Graphs/Graphs
 > eg: search "genre"<br>
 >> Text Search: It searches genre in all uploaded ontologies<br>
 
-> 1.2 SPARQL Endpoint<br>
-[SPARQL Endpoint](http://localhost:8890/sparql/)<br>
-select distinct ?Concept where {[] a ?Concept} LIMIT 100<br>
+> 1.2 [SPARQL Endpoint](http://localhost:8890/sparql/)<br>
+`select distinct ?Concept where {[] a ?Concept} LIMIT 100`<br>
 
 > 1.3 Interface/ISQL<br>
-
+>> `SPARQL SELECT * FROM <http://example.com/> WHERE {?s ?p ?o .};`
 > 1.4 Terminal<br>
-
+...
 ## 2. Query different databases in virtuoso
 ### 2.0 Query among CantusDB and SimssaDB<br>
 Linked Data/Graphs/Graphs: urn:simssadb urn:cantusdb<br>
