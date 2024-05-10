@@ -90,8 +90,10 @@ Linked Data/Graphs/Graphs
 ...
 ## 2. Query different databases in virtuoso
 ### 2.0 Query among CantusDB and SimssaDB and ...<br>
-Linked Data/Graphs/Graphs: urn:simssadb urn:cantusdb<br>
-Ask GPT: _As @prefix wdt: http://www.wikidata.org/prop/direct/ is known, I have two Graphs in open link virtuoso, named respectively “urn:simssadb”, “urn:cantusdb”. How can I look for all the triples with the Property wdt:P136 in both of the two Graphs. Please give the SPARQL codes._<br>
+* Linked Data/Graphs/Graphs: urn:simssadb urn:cantusdb<br>
+* ask GPT: 
+_As @prefix wdt: http://www.wikidata.org/prop/direct/ is known, I have two Graphs in open link virtuoso, named respectively “urn:simssadb”, “urn:cantusdb”. How can I look for all the triples with the Property wdt:P136 in both of the two Graphs. Please give the SPARQL codes._<br>
+* reply:
 `PREFIX wdt: <http://www.wikidata.org/prop/direct/>`<br>
 `SELECT * `<br>
 `WHERE {`<br>
