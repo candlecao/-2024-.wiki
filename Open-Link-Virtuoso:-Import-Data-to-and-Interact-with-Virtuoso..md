@@ -77,14 +77,16 @@ Any attribute/field should be mapped to an URI to represent property before it c
 Named Graph: A graph as apposed to a database in a RDB has a URI.
 Linked Data/Graphs/Graphs
 ## 1. Query (with SPARQL)
-> 1.1 faceted search (with Key Word)<br>
+> 1.0 faceted search (with Key Word)<br>
 > eg: search "genre"<br>
 >> Text Search: It searches genre in all uploaded ontologies<br>
 
+> 1.1 SPARQL Interface<br>
+Linked Data/SPARQL
 > 1.2 [SPARQL Endpoint](http://localhost:8890/sparql/)<br>
 `select distinct ?Concept where {[] a ?Concept} LIMIT 100`<br>
 
-> 1.3 Interface/ISQL<br>
+> 1.3 ISQL<br>
 >> `SPARQL SELECT * FROM <http://example.com/> WHERE {?s ?p ?o .};`
 > 1.4 Terminal<br>
 ...
